@@ -1,0 +1,349 @@
+{
+  "pilot": {
+    "bcast_host": "127.0.0.1",
+    "bcast_port": 8766,
+    "detection_config": {
+      "decode_sharpening": 0.25,
+      "max_pose_age_ms": 50,
+      "motion_budget_deg": 20.0,
+      "nthreads": 4,
+      "quad_decimate": 2.0
+    },
+    "excluded": [],
+    "fixations": {
+      "i2mc": {
+        "downsample_factors": [],
+        "interp_edge_samples": 2,
+        "max_disp_deg": 4.763641690726177,
+        "max_interp_gap_ms": 250.0,
+        "merge_dist_deg": 1.9091524329963763,
+        "merge_gap_ms": 81.0,
+        "min_dur_ms": 50.0,
+        "onoffset_thresh": 3.0,
+        "step_ms": 20.0,
+        "threshold_n_std": 2.0,
+        "window_ms": 200.0
+      },
+      "reproject": true
+    },
+    "id": "7f3c2a10-0000-4000-8000-000000000002",
+    "is_locked": true,
+    "name": "Pilot, single monitor",
+    "record_evidence": true,
+    "surfaces": [
+      {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "tag_layouts": {
+          "0": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              40.0,
+              0.0
+            ],
+            [
+              40.0,
+              40.0
+            ],
+            [
+              0.0,
+              40.0
+            ]
+          ],
+          "1": [
+            [
+              480.0,
+              0.0
+            ],
+            [
+              520.0,
+              0.0
+            ],
+            [
+              520.0,
+              40.0
+            ],
+            [
+              480.0,
+              40.0
+            ]
+          ],
+          "2": [
+            [
+              480.0,
+              250.0
+            ],
+            [
+              520.0,
+              250.0
+            ],
+            [
+              520.0,
+              290.0
+            ],
+            [
+              480.0,
+              290.0
+            ]
+          ],
+          "3": [
+            [
+              0.0,
+              250.0
+            ],
+            [
+              40.0,
+              250.0
+            ],
+            [
+              40.0,
+              290.0
+            ],
+            [
+              0.0,
+              290.0
+            ]
+          ]
+        },
+        "validation_accuracy_threshold_deg": null,
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      }
+    ],
+    "validation_enabled": true
+  },
+  "reading": {
+    "bcast_host": "127.0.0.1",
+    "bcast_port": 8765,
+    "detection_config": {
+      "decode_sharpening": 0.25,
+      "max_pose_age_ms": 50,
+      "motion_budget_deg": 20.0,
+      "nthreads": 4,
+      "quad_decimate": 2.0
+    },
+    "excluded": [],
+    "fixations": {
+      "i2mc": {
+        "downsample_factors": [],
+        "interp_edge_samples": 2,
+        "max_disp_deg": 4.763641690726177,
+        "max_interp_gap_ms": 250.0,
+        "merge_dist_deg": 1.9091524329963763,
+        "merge_gap_ms": 81.0,
+        "min_dur_ms": 50.0,
+        "onoffset_thresh": 3.0,
+        "step_ms": 20.0,
+        "threshold_n_std": 2.0,
+        "window_ms": 200.0
+      },
+      "reproject": true
+    },
+    "id": "7f3c2a10-0000-4000-8000-000000000001",
+    "is_locked": true,
+    "name": "Reading study 2026",
+    "record_evidence": true,
+    "surfaces": [
+      {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "tag_layouts": {
+          "0": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              40.0,
+              0.0
+            ],
+            [
+              40.0,
+              40.0
+            ],
+            [
+              0.0,
+              40.0
+            ]
+          ],
+          "1": [
+            [
+              480.0,
+              0.0
+            ],
+            [
+              520.0,
+              0.0
+            ],
+            [
+              520.0,
+              40.0
+            ],
+            [
+              480.0,
+              40.0
+            ]
+          ],
+          "2": [
+            [
+              480.0,
+              250.0
+            ],
+            [
+              520.0,
+              250.0
+            ],
+            [
+              520.0,
+              290.0
+            ],
+            [
+              480.0,
+              290.0
+            ]
+          ],
+          "3": [
+            [
+              0.0,
+              250.0
+            ],
+            [
+              40.0,
+              250.0
+            ],
+            [
+              40.0,
+              290.0
+            ],
+            [
+              0.0,
+              290.0
+            ]
+          ]
+        },
+        "validation_accuracy_threshold_deg": null,
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      {
+        "height_mm": 210.0,
+        "name": "Answer sheet",
+        "tag_layouts": {
+          "4": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              30.0,
+              0.0
+            ],
+            [
+              30.0,
+              30.0
+            ],
+            [
+              0.0,
+              30.0
+            ]
+          ],
+          "5": [
+            [
+              267.0,
+              0.0
+            ],
+            [
+              297.0,
+              0.0
+            ],
+            [
+              297.0,
+              30.0
+            ],
+            [
+              267.0,
+              30.0
+            ]
+          ],
+          "6": [
+            [
+              267.0,
+              180.0
+            ],
+            [
+              297.0,
+              180.0
+            ],
+            [
+              297.0,
+              210.0
+            ],
+            [
+              267.0,
+              210.0
+            ]
+          ]
+        },
+        "validation_accuracy_threshold_deg": null,
+        "validation_targets": [],
+        "width_mm": 297.0
+      }
+    ],
+    "validation_enabled": true
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "all_pass": {
+    "device_count": 2,
+    "devices": [
+      {
+        "completed": 1,
+        "device": "Neon A",
+        "device_id": 1,
+        "newest": {
+          "device_id": 1,
+          "inaccurate": false,
+          "matched": 3,
+          "state": "scored",
+          "total": 3,
+          "usable": true,
+          "verdict": "all_matched"
+        },
+        "timed_lag_ms": 20.0,
+        "usable": 1
+      },
+      {
+        "completed": 1,
+        "device": "G3 lab",
+        "device_id": 2,
+        "newest": {
+          "device_id": 2,
+          "inaccurate": false,
+          "matched": 3,
+          "state": "scored",
+          "total": 3,
+          "usable": true,
+          "verdict": "all_matched"
+        },
+        "timed_lag_ms": 20.0,
+        "usable": 1
+      }
+    ],
+    "episode_count": 2,
+    "unreadable": [],
+    "worst": {
+      "device_id": 1,
+      "inaccurate": false,
+      "matched": 3,
+      "state": "scored",
+      "total": 3,
+      "usable": true,
+      "verdict": "all_matched"
+    }
+  },
+  "manifest_torn": {
+    "device_count": 0,
+    "devices": [],
+    "episode_count": 0,
+    "unreadable": [
+      "ep-1.json: manifest.json cannot be read, so the targets cannot be drawn",
+      "ep-2.json: manifest.json cannot be read, so the targets cannot be drawn"
+    ],
+    "worst": null
+  },
+  "none_matched_beside_unvalidated": {
+    "device_count": 1,
+    "devices": [
+      {
+        "completed": 1,
+        "device": "Neon A",
+        "device_id": 1,
+        "newest": {
+          "device_id": 1,
+          "inaccurate": false,
+          "matched": 0,
+          "state": "scored",
+          "total": 3,
+          "usable": false,
+          "verdict": "none_matched"
+        },
+        "timed_lag_ms": 20.0,
+        "usable": 0
+      },
+      {
+        "completed": 0,
+        "device": "G3 lab",
+        "device_id": 2,
+        "newest": null,
+        "timed_lag_ms": null,
+        "usable": 0
+      }
+    ],
+    "episode_count": 1,
+    "unreadable": [],
+    "worst": {
+      "device_id": 1,
+      "inaccurate": false,
+      "matched": 0,
+      "state": "scored",
+      "total": 3,
+      "usable": false,
+      "verdict": "none_matched"
+    }
+  },
+  "rushed_beside_pass": {
+    "device_count": 2,
+    "devices": [
+      {
+        "completed": 2,
+        "device": "Neon A",
+        "device_id": 1,
+        "newest": {
+          "device_id": 1,
+          "inaccurate": false,
+          "matched": 3,
+          "state": "scored",
+          "total": 3,
+          "usable": false,
+          "verdict": "points_step_short"
+        },
+        "timed_lag_ms": 20.0,
+        "usable": 1
+      },
+      {
+        "completed": 1,
+        "device": "G3 lab",
+        "device_id": 2,
+        "newest": {
+          "device_id": 2,
+          "inaccurate": false,
+          "matched": 3,
+          "state": "scored",
+          "total": 3,
+          "usable": true,
+          "verdict": "all_matched"
+        },
+        "timed_lag_ms": 20.0,
+        "usable": 1
+      }
+    ],
+    "episode_count": 3,
+    "unreadable": [],
+    "worst": {
+      "device_id": 1,
+      "inaccurate": false,
+      "matched": 3,
+      "state": "scored",
+      "total": 3,
+      "usable": false,
+      "verdict": "points_step_short"
+    }
+  }
+}

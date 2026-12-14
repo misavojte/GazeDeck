@@ -1,0 +1,4 @@
+# Per-frame stage functions take their buffers and calibration as separate
+# arguments (static dispatch, no struct built per call).
+# 11 is the widest today; a wider one is a signal, not a style nit.
+too-many-arguments-threshold = 11

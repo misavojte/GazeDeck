@@ -1,0 +1,91 @@
+{
+  "config": {
+    "i2mc": {
+      "downsample_factors": [],
+      "interp_edge_samples": 2,
+      "max_disp_deg": 4.763642,
+      "max_interp_gap_ms": 250.0,
+      "merge_dist_deg": 1.909152,
+      "merge_gap_ms": 81.0,
+      "min_dur_ms": 50.0,
+      "onoffset_thresh": 3.0,
+      "step_ms": 20.0,
+      "threshold_n_std": 2.0,
+      "window_ms": 200.0
+    },
+    "reproject": true
+  },
+  "eyemovementtype_values": [
+    "Fixation",
+    "NotClassified",
+    "TrackingLoss",
+    "SurfaceLoss"
+  ],
+  "fixation_samples": "fixation_samples.csv",
+  "is_reference": true,
+  "journal_rows": 0,
+  "operator_segments": [],
+  "recording_unclosed": true,
+  "results": [
+    {
+      "device": "<text>",
+      "device_end": 1790000003.035,
+      "device_start": 1790000000.005,
+      "episode_id": null,
+      "fixation_durations_ms": [
+        984.999895,
+        775.000095,
+        995.000124
+      ],
+      "fixation_inside": [
+        true,
+        true,
+        true
+      ],
+      "ms_by_type": {
+        "fixation": 2755.000114,
+        "not_classified": 40.0002,
+        "surface_loss": 0.0,
+        "tracking_loss": 239.999771
+      },
+      "n_fixations": 3,
+      "n_samples": 547,
+      "participant": "golden",
+      "stimulus": "Session",
+      "surfaces": [
+        {
+          "csv_stimulus": "Session",
+          "fixation_ms": 2755.000114,
+          "fixation_ms_inside": 2755.000114,
+          "n_fixations": 3,
+          "n_fixations_inside": 3,
+          "n_samples_moved": 0,
+          "n_samples_usable": 547,
+          "name": "Screen",
+          "surface": 0,
+          "viewing_distance_mm": 600.0
+        }
+      ],
+      "validation_number": null,
+      "verdict": null,
+      "wall_end": 1790000003.035,
+      "wall_start": 1790000000.005,
+      "window_clock": null
+    }
+  ],
+  "source": [
+    {
+      "classifier_rate_hz": 200.0,
+      "device": "<text>",
+      "gaze_rate_hz": 200.000013,
+      "gazes_complete": true,
+      "gazes_rows": 547,
+      "n_expected_samples": 607,
+      "n_missing_samples": 60,
+      "participant": "golden",
+      "poses_complete": true,
+      "poses_rows": 1,
+      "time_origin_device_ts": 1790000000.005
+    }
+  ]
+}

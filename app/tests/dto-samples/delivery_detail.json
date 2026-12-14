@@ -1,0 +1,402 @@
+{
+  "current": {
+    "analysis_revision": 1,
+    "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+    "consumers": [
+      {
+        "c_back_ms": {
+          "max": 0.650406,
+          "mean": 0.504779,
+          "min": 0.250101,
+          "n": 4000,
+          "p50": 0.533104,
+          "p95": 0.648499,
+          "p99": 0.649691
+        },
+        "c_fwd_ms": {
+          "max": 0.750303,
+          "mean": 0.568153,
+          "min": 0.250101,
+          "n": 4000,
+          "p50": 0.603199,
+          "p95": 0.748634,
+          "p99": 0.750065
+        },
+        "c_rt_ms": {
+          "max": 3.69072,
+          "mean": 3.209301,
+          "min": 2.579451,
+          "n": 4000,
+          "p50": 3.193617,
+          "p95": 3.685236,
+          "p99": 3.690004
+        },
+        "d1_ms": {
+          "max": 2.5,
+          "mean": 2.136371,
+          "min": 1.500244,
+          "n": 4000,
+          "p50": 2.207031,
+          "p95": 2.496826,
+          "p99": 2.5
+        },
+        "peer": "127.0.0.1:50000",
+        "ping_rtt_ms": {
+          "max": 0.6,
+          "mean": 0.5,
+          "min": 0.4,
+          "n": 3,
+          "p50": 0.5,
+          "p95": 0.6,
+          "p99": 0.6
+        },
+        "same_clock": false
+      }
+    ],
+    "devices": [
+      {
+        "a_ms": {
+          "max": 40.299892,
+          "mean": 36.674098,
+          "min": 30.306339,
+          "n": 4000,
+          "p50": 37.380457,
+          "p95": 40.268898,
+          "p99": 40.2987
+        },
+        "b_ms": {
+          "max": 1.2,
+          "mean": 1.05458,
+          "min": 0.800063,
+          "n": 4000,
+          "p50": 1.082804,
+          "p95": 1.198776,
+          "p99": 1.199946
+        },
+        "label": "Neon A",
+        "offset_source": "two_way_probe",
+        "pose": {
+          "a_ms": {
+            "max": 46.300173,
+            "mean": 44.115454,
+            "min": 40.328503,
+            "n": 600,
+            "p50": 44.546366,
+            "p95": 46.27943,
+            "p99": 46.299219
+          },
+          "a_negative_rows": 0,
+          "decode_ms": {
+            "max": 4.1,
+            "mean": 3.737453,
+            "min": 3.103811,
+            "n": 600,
+            "p50": 3.808418,
+            "p95": 4.096665,
+            "p99": 4.099882
+          },
+          "detect_ms": {
+            "max": 10.999999,
+            "mean": 9.908204,
+            "min": 8.008507,
+            "n": 600,
+            "p50": 10.117822,
+            "p95": 10.990233,
+            "p99": 10.999602
+          },
+          "handoff_ms": {
+            "max": 0.5,
+            "mean": 0.427196,
+            "min": 0.300049,
+            "n": 600,
+            "p50": 0.440821,
+            "p95": 0.499398,
+            "p99": 0.499963
+          },
+          "mailbox_ms": {
+            "max": 0.4,
+            "mean": 0.327394,
+            "min": 0.200665,
+            "n": 600,
+            "p50": 0.341624,
+            "p95": 0.399341,
+            "p99": 0.399975
+          },
+          "queue_ms": {
+            "max": 0.9,
+            "mean": 0.790892,
+            "min": 0.60129,
+            "n": 600,
+            "p50": 0.812093,
+            "p95": 0.899013,
+            "p99": 0.899962
+          },
+          "rows": 600,
+          "rows_with_latency": 600,
+          "total_ms": {
+            "max": 15.900928,
+            "mean": 15.191139,
+            "min": 13.710299,
+            "n": 600,
+            "p50": 15.418233,
+            "p95": 15.88959,
+            "p99": 15.900306
+          }
+        }
+      }
+    ],
+    "flags": [
+      "One clock step of 4 ms at 10:22:31 was absorbed by the probe."
+    ],
+    "gazedeck_version": "0.1.0",
+    "generated_at": "2026-10-30T14:02:40+01:00",
+    "rules_match_current": true
+  },
+  "no_provenance": {
+    "analysis_revision": null,
+    "build_commit": null,
+    "consumers": [
+      {
+        "c_back_ms": {
+          "max": 0.650406,
+          "mean": 0.504779,
+          "min": 0.250101,
+          "n": 4000,
+          "p50": 0.533104,
+          "p95": 0.648499,
+          "p99": 0.649691
+        },
+        "c_fwd_ms": {
+          "max": 0.750303,
+          "mean": 0.568153,
+          "min": 0.250101,
+          "n": 4000,
+          "p50": 0.603199,
+          "p95": 0.748634,
+          "p99": 0.750065
+        },
+        "c_rt_ms": {
+          "max": 3.69072,
+          "mean": 3.209301,
+          "min": 2.579451,
+          "n": 4000,
+          "p50": 3.193617,
+          "p95": 3.685236,
+          "p99": 3.690004
+        },
+        "d1_ms": {
+          "max": 2.5,
+          "mean": 2.136371,
+          "min": 1.500244,
+          "n": 4000,
+          "p50": 2.207031,
+          "p95": 2.496826,
+          "p99": 2.5
+        },
+        "peer": "127.0.0.1:50000",
+        "ping_rtt_ms": {
+          "max": 0.6,
+          "mean": 0.5,
+          "min": 0.4,
+          "n": 3,
+          "p50": 0.5,
+          "p95": 0.6,
+          "p99": 0.6
+        },
+        "same_clock": false
+      }
+    ],
+    "devices": [
+      {
+        "a_ms": {
+          "max": 40.299892,
+          "mean": 36.674098,
+          "min": 30.306339,
+          "n": 4000,
+          "p50": 37.380457,
+          "p95": 40.268898,
+          "p99": 40.2987
+        },
+        "b_ms": {
+          "max": 1.2,
+          "mean": 1.05458,
+          "min": 0.800063,
+          "n": 4000,
+          "p50": 1.082804,
+          "p95": 1.198776,
+          "p99": 1.199946
+        },
+        "label": "Neon A",
+        "offset_source": "two_way_probe",
+        "pose": {
+          "a_ms": {
+            "max": 46.300173,
+            "mean": 44.115454,
+            "min": 40.328503,
+            "n": 600,
+            "p50": 44.546366,
+            "p95": 46.27943,
+            "p99": 46.299219
+          },
+          "a_negative_rows": 0,
+          "decode_ms": {
+            "max": 4.1,
+            "mean": 3.737453,
+            "min": 3.103811,
+            "n": 600,
+            "p50": 3.808418,
+            "p95": 4.096665,
+            "p99": 4.099882
+          },
+          "detect_ms": {
+            "max": 10.999999,
+            "mean": 9.908204,
+            "min": 8.008507,
+            "n": 600,
+            "p50": 10.117822,
+            "p95": 10.990233,
+            "p99": 10.999602
+          },
+          "handoff_ms": {
+            "max": 0.5,
+            "mean": 0.427196,
+            "min": 0.300049,
+            "n": 600,
+            "p50": 0.440821,
+            "p95": 0.499398,
+            "p99": 0.499963
+          },
+          "mailbox_ms": {
+            "max": 0.4,
+            "mean": 0.327394,
+            "min": 0.200665,
+            "n": 600,
+            "p50": 0.341624,
+            "p95": 0.399341,
+            "p99": 0.399975
+          },
+          "queue_ms": {
+            "max": 0.9,
+            "mean": 0.790892,
+            "min": 0.60129,
+            "n": 600,
+            "p50": 0.812093,
+            "p95": 0.899013,
+            "p99": 0.899962
+          },
+          "rows": 600,
+          "rows_with_latency": 600,
+          "total_ms": {
+            "max": 15.900928,
+            "mean": 15.191139,
+            "min": 13.710299,
+            "n": 600,
+            "p50": 15.418233,
+            "p95": 15.88959,
+            "p99": 15.900306
+          }
+        }
+      }
+    ],
+    "flags": [
+      "One clock step of 4 ms at 10:22:31 was absorbed by the probe."
+    ],
+    "gazedeck_version": "0.1.0",
+    "generated_at": "2026-10-30T14:02:40+01:00",
+    "rules_match_current": false
+  },
+  "old_pose": {
+    "analysis_revision": null,
+    "build_commit": null,
+    "consumers": [],
+    "devices": [
+      {
+        "a_ms": {
+          "max": 40.299892,
+          "mean": 36.674098,
+          "min": 30.306339,
+          "n": 4000,
+          "p50": 37.380457,
+          "p95": 40.268898,
+          "p99": 40.2987
+        },
+        "b_ms": {
+          "max": 1.2,
+          "mean": 1.05458,
+          "min": 0.800063,
+          "n": 4000,
+          "p50": 1.082804,
+          "p95": 1.198776,
+          "p99": 1.199946
+        },
+        "label": "Neon A",
+        "offset_source": "sender_reports",
+        "pose": {
+          "a_ms": null,
+          "a_negative_rows": 0,
+          "decode_ms": null,
+          "detect_ms": null,
+          "handoff_ms": null,
+          "mailbox_ms": null,
+          "queue_ms": null,
+          "rows": 600,
+          "rows_with_latency": 0,
+          "total_ms": null
+        }
+      }
+    ],
+    "flags": [
+      "Neon A: no pose row carries a latency stamp, so the pose path's decomposition and its A are unavailable"
+    ],
+    "gazedeck_version": "0.1.0",
+    "generated_at": "2026-10-30T14:02:40+01:00",
+    "rules_match_current": false
+  },
+  "old_pose_no_means": {
+    "analysis_revision": null,
+    "build_commit": null,
+    "consumers": [],
+    "devices": [
+      {
+        "a_ms": {
+          "max": 40.299892,
+          "mean": null,
+          "min": 30.306339,
+          "n": 4000,
+          "p50": 37.380457,
+          "p95": 40.268898,
+          "p99": 40.2987
+        },
+        "b_ms": {
+          "max": 1.2,
+          "mean": null,
+          "min": 0.800063,
+          "n": 4000,
+          "p50": 1.082804,
+          "p95": 1.198776,
+          "p99": 1.199946
+        },
+        "label": "Neon A",
+        "offset_source": "sender_reports",
+        "pose": {
+          "a_ms": null,
+          "a_negative_rows": 0,
+          "decode_ms": null,
+          "detect_ms": null,
+          "handoff_ms": null,
+          "mailbox_ms": null,
+          "queue_ms": null,
+          "rows": 600,
+          "rows_with_latency": 0,
+          "total_ms": null
+        }
+      }
+    ],
+    "flags": [
+      "Neon A: no pose row carries a latency stamp, so the pose path's decomposition and its A are unavailable"
+    ],
+    "gazedeck_version": "0.1.0",
+    "generated_at": "2026-10-30T14:02:40+01:00",
+    "rules_match_current": false
+  }
+}

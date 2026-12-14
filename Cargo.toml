@@ -1,0 +1,59 @@
+[workspace]
+resolver = "2"
+members = [
+    "analysis",
+    "app",
+    "core",
+    "tauri",
+    "tools/contract",
+]
+
+# Release version = 0.<FORMAT_VERSION>, pinned by `release_version_is_format_version`.
+[workspace.package]
+version = "0.1.0"
+
+[workspace.dependencies]
+nalgebra = { version = "0.32", features = ["serde-serialize"] }
+# "rc": lets row schemas carry `Arc<str>` labels — serialised as plain
+# strings, cloned as refcount bumps on the 200 Hz evidence path.
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+# Wire types exported to the GUI's types.ts (tauri/src/app/ts_export/). Derive only: compile time, no runtime code. RC: pinned exactly.
+specta = { version = "=2.0.0-rc.28", features = ["derive"] }
+thiserror = "2"
+
+# Dependencies build without debug info; workspace crates keep it.
+# 2026-11-06, 20 threads, 15.7 GB RAM: relinking every test and example
+# binary after a core change took +20 GB of commit with full debug info.
+# Two loop sessions died there (0xC0000409) and the gate hit LNK1102.
+[profile.dev.package."*"]
+debug = false
+
+# Workspace crates: line tables only (backtraces keep file:line, debugger
+# shows no locals). 2026-11-12, core edit, cargo test -p core -p app
+# --no-run: 47-58 s -> 17-18 s; --lib --tests 33-48 s -> 13-15 s.
+[profile.dev]
+debug = "line-tables-only"
+# No thin-local LTO: at core's opt-level 2 it re-optimises across every codegen
+# unit of the crate on each rebuild. Release sets its own `lto`.
+lto = "off"
+
+# Core is optimised in dev and test builds; debug assertions and overflow
+# checks stay on. The lag-estimator tests (scene_lag, nod_sim, lag_score,
+# target_lag) take most of core's unit-test CPU time: core unit tests
+# 65 s -> 5 s; core+app tests after a core edit 115 s -> 31 s to run, build
+# no slower (132 s -> 95 s). A slow machine may override it in its
+# user-level cargo config.
+[profile.dev.package.gazedeck-core]
+opt-level = 2
+
+# Same reason: the app's tests run the offline readers and classifier (21 s with
+# core optimised, 42 s without).
+[profile.dev.package.gazedeck-analysis]
+opt-level = 2
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+opt-level = 3
+strip = true

@@ -1,0 +1,17 @@
+stimulus,participant,timestamp,duration,eyemovementtype,AOI,X,Y,fixation_id,surface
+Session,golden,0.0,200.0,TrackingLoss,,,,,
+Session,golden,200.0,795.0,Fixation,,7.8,8.0,1,Screen
+Session,golden,995.0,25.0,NotClassified,,26.0,26.0,,Screen
+Session,golden,1020.0,995.0,Fixation,,48.0,48.1,2,Screen
+Session,golden,2015.0,25.0,NotClassified,,70.0,34.0,,Screen
+Session,golden,2040.0,210.0,Fixation,,97.8,7.8,3,Screen
+Session,golden,2250.0,5.0,NotClassified,,100.8,8.3,,Screen
+Session,golden,2255.0,300.0,TrackingLoss,,,,,
+Session,golden,2555.0,585.0,Fixation,,97.9,8.0,4,Screen
+Session,golden,3140.0,200.0,SurfaceLoss,,,,,
+Validation 1,golden,1300.0,715.0,Fixation,,47.9,48.0,5,Screen
+Validation 1,golden,2015.0,25.0,NotClassified,,70.0,34.0,,Screen
+Validation 1,golden,2040.0,210.0,Fixation,,97.8,7.8,6,Screen
+Validation 1,golden,2250.0,5.0,NotClassified,,100.8,8.3,,Screen
+Validation 1,golden,2255.0,300.0,TrackingLoss,,,,,
+Validation 1,golden,2555.0,45.0,NotClassified,,96.3,11.0,,Screen

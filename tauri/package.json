@@ -1,0 +1,50 @@
+{
+  "name": "gazedeck-gui",
+  "private": true,
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "postinstall": "playwright install chromium",
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings && npm run ui:check",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "tauri": "tauri",
+    "bundle": "node scripts/bundle.mjs",
+    "ui:review": "playwright test",
+    "ui:check": "tsc --noEmit -p ui-review/tsconfig.json",
+    "lint": "eslint . && knip",
+    "fix": "eslint . --fix && knip --fix --fix-type dependencies"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@tauri-apps/api": "^2"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.65.1",
+    "@sveltejs/adapter-static": "^3.0.6",
+    "@sveltejs/kit": "^2.9.0",
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "@tailwindcss/vite": "^4.2.2",
+    "@tauri-apps/cli": "^2",
+    "@types/node": "^22.20.5",
+    "eslint": "^9.39.5",
+    "eslint-plugin-svelte": "^3.24.1",
+    "eslint-plugin-unused-imports": "^4.4.1",
+    "knip": "^5.88.1",
+    "svelte": "^5.29.0",
+    "svelte-check": "^4.0.0",
+    "tailwindcss": "^4.2.2",
+    "typescript": "~5.6.2",
+    "typescript-eslint": "^8.72.1",
+    "vite": "^6.0.3"
+  },
+  "overrides": {
+    "playwright-core": "1.65.1"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

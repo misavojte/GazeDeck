@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand: #cd1404;
+    --color-brand-dark: #a20d03;
+    --color-brand-light: #fff1f2;
+}
+
+/* Card inset, one token: content of cards stacked in one region starts on one x.
+   Outside @theme: read as `px-(--card-pad-x)`, `border-(length:--card-border)`. */
+:root {
+    --card-pad-x: 1rem;
+    --card-border: 1px;
+}
+
+/* Repeated rows. The list is
+   one grid whose column tracks it names per list, for example
+   `grid-cols-[[name]_minmax(0,1fr)_[word]_4rem]`; every row is a subgrid
+   spanning them, and every cell names its track (`col-[word]`), so a cell
+   one row lacks leaves its track empty and the cells after it keep their x.
+   No column gap by default: an empty conditional track would still cost
+   one. Spacing sits on the cells (`ml-*`), or a list with no conditional
+   cell sets `gap-x-*`. A varying word gets a fixed track, never `auto`: an
+   auto track resizes with the widest word and moves every row. ui-review's
+   `rowOrder` (capture.ts) reports rows that do not line up. */
+@utility row-list {
+    display: grid;
+}
+
+@utility row {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    align-items: center;
+}
+
+@layer base {
+    body {
+        background-color: #f1f5f9;
+        color: #1e293b;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    button,
+    [role="button"],
+    a,
+    select,
+    summary,
+    input[type="checkbox"],
+    input[type="radio"],
+    input[type="range"] {
+        cursor: pointer;
+    }
+
+    button:disabled,
+    [role="button"][aria-disabled="true"],
+    input:disabled {
+        cursor: not-allowed;
+    }
+
+    /* The one keyboard focus indicator. No component writes its own:
+       a dark container sets --focus-ring on itself, a container that clips
+       an outset ring sets --focus-offset: -2px (or a single site adds
+       `focus-visible:-outline-offset-2`). Outline, not a box-shadow ring:
+       it survives forced-colors mode. */
+    :root {
+        --focus-ring: var(--color-brand);
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--focus-ring);
+        outline-offset: var(--focus-offset, 2px);
+    }
+
+    /* Focus scrolling stops this far short of a scroller's edge, so the
+       outset ring of a control scrolled into view is not cut off there. */
+    a,
+    button,
+    input,
+    select,
+    textarea,
+    summary,
+    [tabindex] {
+        scroll-margin: 4px;
+    }
+
+    /* Text fields are full width inside scrollers: inset, painted on the
+       field's own light background, never clipped. */
+    input:not([type="checkbox"], [type="radio"], [type="range"]):focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+        outline-offset: -2px;
+    }
+}
+
+/* Normalise form controls: same height, appearance, consistent look */
+input[type="number"],
+input[type="text"],
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    line-height: 1.25;
+}
+
+/* Remove number spinner arrows for cleaner look */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Select arrow indicator */
+select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    padding-right: 28px;
+}
+
+/* The UA dialog style caps size and sets a colour. Reset it in the base layer
+   so any utility a caller passes (max-h-[80vh]) wins, and text inherits the
+   page colour. */
+@layer base {
+    dialog {
+        max-width: none;
+        max-height: none;
+        color: inherit;
+    }
+}
+
+/* Motion. Status never
+   animates; an infinite animation only turns a `data-wait` spinner of an
+   indeterminate wait. Under reduced motion every CSS animation and
+   transition, pseudo-elements included, ends at once (a spinner shows its
+   first frame). ui-review checks both on every shot. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after,
+    ::backdrop {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

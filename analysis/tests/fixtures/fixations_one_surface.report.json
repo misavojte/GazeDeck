@@ -1,0 +1,147 @@
+{
+  "config": {
+    "i2mc": {
+      "downsample_factors": [],
+      "interp_edge_samples": 2,
+      "max_disp_deg": 4.763642,
+      "max_interp_gap_ms": 250.0,
+      "merge_dist_deg": 1.909152,
+      "merge_gap_ms": 81.0,
+      "min_dur_ms": 50.0,
+      "onoffset_thresh": 3.0,
+      "step_ms": 20.0,
+      "threshold_n_std": 2.0,
+      "window_ms": 200.0
+    },
+    "reproject": true
+  },
+  "eyemovementtype_values": [
+    "Fixation",
+    "NotClassified",
+    "TrackingLoss",
+    "SurfaceLoss"
+  ],
+  "fixation_samples": "fixation_samples.csv",
+  "is_reference": true,
+  "journal_rows": 5,
+  "operator_segments": [
+    {
+      "kind": "trial",
+      "wall_end": 1790000001.2,
+      "wall_start": 1790000000.5
+    },
+    {
+      "kind": "free_use",
+      "wall_end": 1790000003.335,
+      "wall_start": 1790000002.0
+    }
+  ],
+  "recording_unclosed": true,
+  "results": [
+    {
+      "device": "<text>",
+      "device_end": 1790000003.335,
+      "device_start": 1790000000.0,
+      "episode_id": null,
+      "fixation_durations_ms": [
+        794.999838,
+        995.000124,
+        210.000038,
+        585.000038
+      ],
+      "fixation_inside": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "ms_by_type": {
+        "fixation": 2585.000038,
+        "not_classified": 55.000067,
+        "surface_loss": 200.000048,
+        "tracking_loss": 500.0
+      },
+      "n_fixations": 4,
+      "n_samples": 608,
+      "participant": "golden",
+      "stimulus": "Session",
+      "surfaces": [
+        {
+          "csv_stimulus": "Session",
+          "fixation_ms": 2585.000038,
+          "fixation_ms_inside": 1789.999962,
+          "n_fixations": 4,
+          "n_fixations_inside": 2,
+          "n_samples_moved": 0,
+          "n_samples_usable": 525,
+          "name": "Screen",
+          "surface": 0,
+          "viewing_distance_mm": 600.0
+        }
+      ],
+      "validation_number": null,
+      "verdict": null,
+      "wall_end": 1790000003.335,
+      "wall_start": 1790000000.0,
+      "window_clock": null
+    },
+    {
+      "device": "<text>",
+      "device_end": 1790000002.595,
+      "device_start": 1790000001.3,
+      "episode_id": "ep-1",
+      "fixation_durations_ms": [
+        715.000153,
+        210.000038
+      ],
+      "fixation_inside": [
+        true,
+        false
+      ],
+      "ms_by_type": {
+        "fixation": 925.000191,
+        "not_classified": 75.000048,
+        "surface_loss": 0.0,
+        "tracking_loss": 299.999952
+      },
+      "n_fixations": 2,
+      "n_samples": 200,
+      "participant": "golden",
+      "stimulus": "<text>",
+      "surfaces": [
+        {
+          "csv_stimulus": "<text>",
+          "fixation_ms": 925.000191,
+          "fixation_ms_inside": 715.000153,
+          "n_fixations": 2,
+          "n_fixations_inside": 1,
+          "n_samples_moved": 0,
+          "n_samples_usable": 199,
+          "name": "Screen",
+          "surface": 0,
+          "viewing_distance_mm": 600.0
+        }
+      ],
+      "validation_number": 1,
+      "verdict": "some_unmatched",
+      "wall_end": 1790000002.6,
+      "wall_start": 1790000001.3,
+      "window_clock": "gaze_arrival"
+    }
+  ],
+  "source": [
+    {
+      "classifier_rate_hz": 200.0,
+      "device": "<text>",
+      "gaze_rate_hz": 200.000002,
+      "gazes_complete": true,
+      "gazes_rows": 608,
+      "n_expected_samples": 668,
+      "n_missing_samples": 60,
+      "participant": "golden",
+      "poses_complete": true,
+      "poses_rows": 1,
+      "time_origin_device_ts": 1790000000.0
+    }
+  ]
+}

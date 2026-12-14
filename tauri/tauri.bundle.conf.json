@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "build": {
+    "beforeBuildCommand": "npm run build && node scripts/stage-cli.mjs"
+  },
+  "bundle": {
+    "active": true,
+    "externalBin": ["binaries/gazedeck"]
+  }
+}

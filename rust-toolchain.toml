@@ -1,0 +1,5 @@
+# One clippy for every machine: the gate fails on any warning, and each
+# release adds lints (1.98 -> 1.100: 15 new warnings in gazedeck-core).
+[toolchain]
+channel = "1.100.0"
+components = ["clippy", "rustfmt"]

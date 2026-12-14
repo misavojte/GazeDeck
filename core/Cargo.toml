@@ -1,0 +1,99 @@
+[package]
+name = "gazedeck-core"
+version.workspace = true
+edition = "2021"
+description = "Core gaze projection engine for GazeDeck — types, projection, vision, devices, network"
+
+[dev-dependencies]
+# `tests/` replay finished recordings through the offline reader. Dev-only, so no cycle in a build; unit tests in `src/` never name it (they would see two copies of this crate).
+gazedeck-analysis = { path = "../analysis" }
+# RFC 4180 reader for the CSVs the export and fixations write (labels with commas and quotes).
+csv = "1"
+criterion = { version = "0.5", default-features = false, features = ["cargo_bench_support"] }
+png = "0.17"
+# `start_paused` for the clock-probe loop test (`device/probe.rs`): five-second
+# probe periods elapse instantly and deterministically instead of leaning on
+# Windows' 15.6 ms timer. Test builds only; the library keeps the feature list
+# above.
+tokio = { version = "1.37", features = ["test-util"] }
+
+# Recording test seams (`count_write_failures_for_tests`, `refuse_next_journal_emit_for_tests`): app
+# tests cannot fill a disk. Enabled by the app's dev-dependencies only, never in a client build.
+[features]
+test-hooks = []
+
+# `fuzz/` builds this crate with `--cfg fuzzing` (`trackers::fuzz_target`).
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(fuzzing)"] }
+
+[[bench]]
+name = "hotpath"
+harness = false
+
+# Allocation counting, not timing — see the module docs. Its own global
+# allocator rules out criterion's harness.
+[[bench]]
+name = "allocations"
+harness = false
+
+# Detection cost against rendered tag36h11 markers (reuses the
+# `surface_truth` renderer). The authoritative AprilTag timing: a blank
+# frame measures only the no-quad floor.
+[[bench]]
+name = "detection"
+harness = false
+
+[dependencies]
+nalgebra = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+specta = { workspace = true }
+thiserror = { workspace = true }
+# A library crate enumerates the features it uses rather than pulling "full"
+# (process/signal/fs/io-std) into every dependent. `gazedeck-app` takes "full"
+# because it owns a binary that needs a runtime, signals and stdin; nothing
+# obliges this crate to carry that for it.
+tokio = { version = "1.37", features = [
+    "rt-multi-thread",
+    "net",
+    "time",
+    "sync",
+    "macros",
+    "io-util",
+] }
+tokio-tungstenite = "0.26"
+futures-util = "0.3"
+bytes = "1"
+# One job: `SO_RCVBUF` on the media sockets before they are bound
+# (`rtsp/session.rs::bind_udp_media_socket`) — tokio's `UdpSocket` has no
+# setter, and a scene-video keyframe burst exceeds the Windows default.
+# Already in the tree through tokio's `net` feature.
+socket2 = "0.6"
+reqwest ={ version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+mdns-sd = "0.19"
+openh264 = "0.6"
+url = "2"
+base64 = "0.22"
+log = "0.4"
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+parking_lot = "0.12"
+# libapriltag 3.4 (AprilRobotics), bundled and statically linked; called
+# directly from `vision::apriltag` (detector) and `vision::forward_blur`
+# (`apriltag_to_image` renders a tag from its codeword; `tests/surface_truth`
+# renders the same bitmaps). No wrapper crate: `apriltag` 0.4 pinned
+# apriltag-sys 0.3 (libapriltag 3.2), whose worker pool races (SIGSEGV).
+# Transcribing 587 codewords into a table instead invites transcription errors.
+apriltag-sys = "0.4"
+zstd = "0.13"
+rustfft = "6.4.1"
+
+# The manifest's `system.cpu` and `system.ram_bytes` on Windows
+# (`recording/host_spec.rs`): the registry's processor name and
+# `GlobalMemoryStatusEx`. Already in the lock through `gazedeck-app`.
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Registry", "Win32_System_SystemInformation"] }
+
+# Raw sync errnos (ENOTSUP, EOPNOTSUPP, EINVAL) in `recording_format::atomic_write`.
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

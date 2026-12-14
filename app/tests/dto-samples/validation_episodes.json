@@ -1,0 +1,6705 @@
+{
+  "beyond_reach_missed": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:12:40+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-1",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    },
+    {
+      "accuracy_threshold_deg": 0.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:30:15+02:00",
+      "condition_notes": [
+        "Median accuracy 0.64 deg over 5 targets is above the study's 0.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 0.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 2,
+        "device_label": "G3 lab",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 2,
+      "episode_id": "ep-g3",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "accuracy_over_threshold"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:41:05+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-2",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 2,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    },
+    {
+      "accuracy_threshold_deg": 1.0,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T11:02:10+02:00",
+      "condition_notes": [
+        "From where the participant sat, the two closest targets were 2.4 deg apart, under the 4.8 deg the classifier needs, so neighbouring targets may have merged into one fixation. Move closer, face the surface more squarely, or use fewer targets."
+      ],
+      "conditions": [
+        "beyond_layout_reach"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.0,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 2.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-far",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": false,
+      "number": 3,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "beyond_layout_reach",
+      "verdict_given": "beyond_layout_reach"
+    }
+  ],
+  "beyond_reach_old": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:12:40+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-1",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    },
+    {
+      "accuracy_threshold_deg": 0.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:30:15+02:00",
+      "condition_notes": [
+        "Median accuracy 0.64 deg over 5 targets is above the study's 0.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 0.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 2,
+        "device_label": "G3 lab",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 2,
+      "episode_id": "ep-g3",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "accuracy_over_threshold"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:41:05+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-2",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 2,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "default",
+      "completed_at": "2026-10-12T11:02:10+02:00",
+      "condition_notes": [
+        "The participant sat about 260 cm from the surface, but this target layout only holds up to about 210 cm, so neighbouring targets may have merged into one fixation. Move closer or use fewer targets."
+      ],
+      "conditions": [
+        "beyond_layout_reach"
+      ],
+      "device": {
+        "accuracy_threshold_deg": null,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 2600.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": null,
+        "layout_needed_angle_deg": null,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-3",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": false,
+      "number": 3,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "beyond_layout_reach",
+      "verdict_given": "all_matched"
+    }
+  ],
+  "beyond_reach_tilted": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:12:40+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-1",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    },
+    {
+      "accuracy_threshold_deg": 0.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:30:15+02:00",
+      "condition_notes": [
+        "Median accuracy 0.64 deg over 5 targets is above the study's 0.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 0.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 2,
+        "device_label": "G3 lab",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 2,
+      "episode_id": "ep-g3",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "accuracy_over_threshold"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:41:05+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-2",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 2,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-11-06T18:30:00+01:00",
+      "condition_notes": [
+        "From where the participant sat, the two closest targets were 2.4 deg apart, under the 4.8 deg the classifier needs, so neighbouring targets may have merged into one fixation. Move closer, face the surface more squarely, or use fewer targets."
+      ],
+      "conditions": [
+        "beyond_layout_reach"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 300.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 2.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-4",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": false,
+      "number": 3,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "beyond_layout_reach",
+      "verdict_given": "beyond_layout_reach"
+    }
+  ],
+  "every_verdict": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:00:00+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-1",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    },
+    {
+      "accuracy_threshold_deg": 0.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T11:00:00+02:00",
+      "condition_notes": [
+        "Median accuracy 0.64 deg over 5 targets is above the study's 0.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 0.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-2",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 2,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "accuracy_over_threshold"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T12:00:00+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.5800000000000001,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": null,
+            "matched_fixation": false,
+            "offset_x_mm": null,
+            "offset_y_mm": null,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-3",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 3,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T13:00:00+02:00",
+      "condition_notes": [
+        "From where the participant sat, the two closest targets were 2.4 deg apart, under the 4.8 deg the classifier needs, so neighbouring targets may have merged into one fixation. Move closer, face the surface more squarely, or use fewer targets."
+      ],
+      "conditions": [
+        "beyond_layout_reach"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 2.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-4",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": false,
+      "number": 4,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "beyond_layout_reach",
+      "verdict_given": "beyond_layout_reach"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T14:00:00+02:00",
+      "condition_notes": [
+        "The points step lasted 1.2 s for 5 targets (under 0.5 s each), so the results are unreliable. Consider running another one."
+      ],
+      "conditions": [
+        "points_step_short"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000001.2
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-5",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": false,
+      "number": 5,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "points_step_short",
+      "verdict_given": "points_step_short"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T15:00:00+02:00",
+      "condition_notes": [
+        "The episode ran past the in-memory capture cap (about 10 min) before the nodding step, so the points were scored on everything captured and the matches are unreliable. Run another, shorter one."
+      ],
+      "conditions": [
+        "points_step_truncated"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": true,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": null,
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-6",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": false,
+      "number": 6,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "points_step_truncated",
+      "verdict_given": "points_step_truncated"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T16:00:00+02:00",
+      "condition_notes": [
+        "No target matched a fixation, so the episode is unusable. Run another one."
+      ],
+      "conditions": [
+        "none_matched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": null,
+        "median_n": 0,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "C",
+            "match_distance_mm": null,
+            "matched_fixation": false,
+            "offset_x_mm": null,
+            "offset_y_mm": null,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "TL",
+            "match_distance_mm": null,
+            "matched_fixation": false,
+            "offset_x_mm": null,
+            "offset_y_mm": null,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "TR",
+            "match_distance_mm": null,
+            "matched_fixation": false,
+            "offset_x_mm": null,
+            "offset_y_mm": null,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": null,
+            "matched_fixation": false,
+            "offset_x_mm": null,
+            "offset_y_mm": null,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BL",
+            "match_distance_mm": null,
+            "matched_fixation": false,
+            "offset_x_mm": null,
+            "offset_y_mm": null,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-7",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 0,
+      "matches_trusted": true,
+      "number": 7,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "none_matched",
+      "verdict_given": "none_matched"
+    }
+  ],
+  "no_threshold": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:12:40+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-1",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    },
+    {
+      "accuracy_threshold_deg": 0.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:30:15+02:00",
+      "condition_notes": [
+        "Median accuracy 0.64 deg over 5 targets is above the study's 0.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 0.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 2,
+        "device_label": "G3 lab",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 2,
+      "episode_id": "ep-g3",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "accuracy_over_threshold"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:41:05+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-2",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 2,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "default",
+      "completed_at": "2026-10-12T11:02:10+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": null,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.8,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.8,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 2.4,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-5",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 3,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    }
+  ],
+  "plot_cap": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T11:25:00+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.9,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.6,
+            "acc_x_deg": 0.36,
+            "acc_y_deg": 0.48,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "C",
+            "match_distance_mm": 5.0,
+            "matched_fixation": true,
+            "offset_x_mm": 3.0,
+            "offset_y_mm": 4.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 6.0,
+            "acc_x_deg": 0.0,
+            "acc_y_deg": 6.0,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "TL",
+            "match_distance_mm": 40.0,
+            "matched_fixation": true,
+            "offset_x_mm": 0.0,
+            "offset_y_mm": -40.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 2.0,
+            "acc_x_deg": 0.0,
+            "acc_y_deg": 0.0,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "TR",
+            "match_distance_mm": 6.4031242374328485,
+            "matched_fixation": true,
+            "offset_x_mm": -4.0,
+            "offset_y_mm": 5.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "J",
+            "match_distance_mm": 5.656854249492381,
+            "matched_fixation": true,
+            "offset_x_mm": 4.0,
+            "offset_y_mm": 4.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.7,
+            "acc_x_deg": 0.42,
+            "acc_y_deg": -0.56,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "BL",
+            "match_distance_mm": 5.0,
+            "matched_fixation": true,
+            "offset_x_mm": 3.0,
+            "offset_y_mm": -4.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-cap",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "J",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    }
+  ],
+  "plot_crowded": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T11:35:00+02:00",
+      "condition_notes": [
+        "Median accuracy 1.70 deg over 3 targets is above the study's 1.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 1.7,
+        "median_n": 3,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 6.0,
+            "acc_x_deg": 0.0,
+            "acc_y_deg": 6.0,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "P",
+            "match_distance_mm": 40.0,
+            "matched_fixation": true,
+            "offset_x_mm": 0.0,
+            "offset_y_mm": -40.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.7,
+            "acc_x_deg": 0.42,
+            "acc_y_deg": -0.56,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "Q",
+            "match_distance_mm": 5.0,
+            "matched_fixation": true,
+            "offset_x_mm": 3.0,
+            "offset_y_mm": -4.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.7,
+            "acc_x_deg": 1.02,
+            "acc_y_deg": -1.36,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "N",
+            "match_distance_mm": 6.4031242374328485,
+            "matched_fixation": true,
+            "offset_x_mm": -4.0,
+            "offset_y_mm": 5.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-crowded",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 3,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "P",
+            "x_norm": 0.3,
+            "y_norm": 0.4
+          },
+          {
+            "label": "Q",
+            "x_norm": 0.3,
+            "y_norm": 0.406896551724138
+          },
+          {
+            "label": "N",
+            "x_norm": 0.7,
+            "y_norm": 0.4
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 3,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "all_matched"
+    }
+  ],
+  "plot_degrees": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T11:20:00+02:00",
+      "condition_notes": [
+        "Only 8/9 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 1.4996,
+        "median_n": 7,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.05,
+            "acc_x_deg": 0.03,
+            "acc_y_deg": 0.04,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "A",
+            "match_distance_mm": 0.6403124237432849,
+            "matched_fixation": true,
+            "offset_x_mm": -0.5,
+            "offset_y_mm": -0.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.4,
+            "acc_x_deg": -0.84,
+            "acc_y_deg": 1.12,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "B",
+            "match_distance_mm": 25.0,
+            "matched_fixation": true,
+            "offset_x_mm": 20.0,
+            "offset_y_mm": 15.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 2.0,
+            "acc_x_deg": 1.2,
+            "acc_y_deg": -1.6,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "C",
+            "match_distance_mm": 9.433981132056603,
+            "matched_fixation": true,
+            "offset_x_mm": -5.0,
+            "offset_y_mm": 8.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 6.0,
+            "acc_x_deg": 0.0,
+            "acc_y_deg": -6.0,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "D",
+            "match_distance_mm": 5.0,
+            "matched_fixation": true,
+            "offset_x_mm": 3.0,
+            "offset_y_mm": 4.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "E",
+            "match_distance_mm": null,
+            "matched_fixation": false,
+            "offset_x_mm": null,
+            "offset_y_mm": null,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 1.0,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "F",
+            "match_distance_mm": 2.8284271247461903,
+            "matched_fixation": true,
+            "offset_x_mm": 2.0,
+            "offset_y_mm": 2.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": null,
+            "acc_y_deg": null,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "G",
+            "match_distance_mm": 1.4142135623730951,
+            "matched_fixation": true,
+            "offset_x_mm": 1.0,
+            "offset_y_mm": 1.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.4996,
+            "acc_x_deg": 1.0608,
+            "acc_y_deg": 1.0608,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "H",
+            "match_distance_mm": 8.48528137423857,
+            "matched_fixation": true,
+            "offset_x_mm": -6.0,
+            "offset_y_mm": -6.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 6.0,
+            "acc_x_deg": -6.0,
+            "acc_y_deg": 0.0,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "I",
+            "match_distance_mm": 7.0710678118654755,
+            "matched_fixation": true,
+            "offset_x_mm": 5.0,
+            "offset_y_mm": 5.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-deg",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 8,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 340.0,
+        "name": "Wall",
+        "validation_targets": [
+          {
+            "label": "A",
+            "x_norm": 0.1,
+            "y_norm": 0.1
+          },
+          {
+            "label": "D",
+            "x_norm": 0.5,
+            "y_norm": 0.1
+          },
+          {
+            "label": "B",
+            "x_norm": 0.9,
+            "y_norm": 0.1
+          },
+          {
+            "label": "I",
+            "x_norm": 0.1,
+            "y_norm": 0.5
+          },
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "E",
+            "x_norm": 0.9,
+            "y_norm": 0.5
+          },
+          {
+            "label": "F",
+            "x_norm": 0.1,
+            "y_norm": 0.9
+          },
+          {
+            "label": "G",
+            "x_norm": 0.5,
+            "y_norm": 0.9
+          },
+          {
+            "label": "H",
+            "x_norm": 0.9,
+            "y_norm": 0.9
+          }
+        ],
+        "width_mm": 600.0
+      },
+      "total": 9,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    }
+  ],
+  "plot_tight": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T11:30:00+02:00",
+      "condition_notes": [
+        "Median accuracy 1.70 deg over 3 targets is above the study's 1.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 1.7,
+        "median_n": 3,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 6.0,
+            "acc_x_deg": 0.0,
+            "acc_y_deg": 6.0,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "P",
+            "match_distance_mm": 40.0,
+            "matched_fixation": true,
+            "offset_x_mm": 0.0,
+            "offset_y_mm": -40.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.7,
+            "acc_x_deg": 0.42,
+            "acc_y_deg": -0.56,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "Q",
+            "match_distance_mm": 5.0,
+            "matched_fixation": true,
+            "offset_x_mm": 3.0,
+            "offset_y_mm": -4.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.7,
+            "acc_x_deg": 1.02,
+            "acc_y_deg": -1.36,
+            "data_loss_pct": 1.5,
+            "fixation_duration_ms": 640.0,
+            "label": "N",
+            "match_distance_mm": 6.4031242374328485,
+            "matched_fixation": true,
+            "offset_x_mm": -4.0,
+            "offset_y_mm": 5.0,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-tight",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 3,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "P",
+            "x_norm": 0.3,
+            "y_norm": 0.4
+          },
+          {
+            "label": "Q",
+            "x_norm": 0.3,
+            "y_norm": 0.48620689655172417
+          },
+          {
+            "label": "N",
+            "x_norm": 0.7,
+            "y_norm": 0.4
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 3,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "all_matched"
+    }
+  ],
+  "recorded": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:12:40+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-1",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    },
+    {
+      "accuracy_threshold_deg": 0.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:30:15+02:00",
+      "condition_notes": [
+        "Median accuracy 0.64 deg over 5 targets is above the study's 0.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 0.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 2,
+        "device_label": "G3 lab",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 2,
+      "episode_id": "ep-g3",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "accuracy_over_threshold"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:41:05+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-2",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 2,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    }
+  ],
+  "verdicts_recorded": [
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T09:58:00+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-0",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": null
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:12:40+02:00",
+      "condition_notes": [],
+      "conditions": [],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-1",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 2,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "all_matched",
+      "verdict_given": "all_matched"
+    },
+    {
+      "accuracy_threshold_deg": 0.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:30:15+02:00",
+      "condition_notes": [
+        "Median accuracy 0.64 deg over 5 targets is above the study's 0.50 deg. Consider recalibrating and running another one."
+      ],
+      "conditions": [
+        "accuracy_over_threshold"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 0.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 2,
+        "device_label": "G3 lab",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 2,
+      "episode_id": "ep-g3",
+      "lag_applied_ms": 20.0,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": true,
+      "number": 1,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "accuracy_over_threshold",
+      "verdict_given": "accuracy_over_threshold"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T10:41:05+02:00",
+      "condition_notes": [
+        "Only 4/5 targets matched. Check the unmatched targets before continuing."
+      ],
+      "conditions": [
+        "some_unmatched"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": 10.0,
+          "ci_low_ms": -90.0,
+          "head_motion_deg": 7.0,
+          "lag_ms": -40.0,
+          "rejected": 11,
+          "status": "imprecise",
+          "vor_gain": 0.81,
+          "windows": 3
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 5.3,
+        "loss_missing_pct": 20.0,
+        "loss_of_received_pct": 12.25,
+        "loss_registration_pct": 2.5,
+        "loss_tracker_pct": 2.0,
+        "median_acc_deg": 1.425,
+        "median_n": 4,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 5000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 29.8,
+        "points_window": [
+          1793000000.0,
+          1793000014.0
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.9,
+            "acc_x_deg": 0.63,
+            "acc_y_deg": 0.54,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 9.9,
+            "matched_fixation": true,
+            "offset_x_mm": 7.2,
+            "offset_y_mm": -5.4,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.25,
+            "acc_x_deg": 0.875,
+            "acc_y_deg": 0.75,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 13.75,
+            "matched_fixation": true,
+            "offset_x_mm": 10.0,
+            "offset_y_mm": -7.5,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 1.6,
+            "acc_x_deg": 1.12,
+            "acc_y_deg": 0.96,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 17.6,
+            "matched_fixation": true,
+            "offset_x_mm": 12.8,
+            "offset_y_mm": -9.6,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": null,
+            "acc_x_deg": 1.3649999999999998,
+            "acc_y_deg": 1.1699999999999997,
+            "data_loss_pct": null,
+            "fixation_duration_ms": null,
+            "label": "BR",
+            "match_distance_mm": 19.499999999999996,
+            "matched_fixation": false,
+            "offset_x_mm": 15.599999999999998,
+            "offset_y_mm": -11.7,
+            "rms_deg": null,
+            "rms_x_deg": null,
+            "rms_y_deg": null,
+            "std_deg": null,
+            "std_x_deg": null,
+            "std_y_deg": null
+          },
+          {
+            "acc_deg": 2.3,
+            "acc_x_deg": 1.61,
+            "acc_y_deg": 1.38,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 25.299999999999997,
+            "matched_fixation": true,
+            "offset_x_mm": 18.4,
+            "offset_y_mm": -13.8,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-2",
+      "lag_applied_ms": null,
+      "lag_usable": false,
+      "matched": 4,
+      "matches_trusted": true,
+      "number": 3,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": true,
+      "verdict": "some_unmatched",
+      "verdict_given": "some_unmatched"
+    },
+    {
+      "accuracy_threshold_deg": 1.5,
+      "accuracy_threshold_source": "recorded",
+      "completed_at": "2026-10-12T11:02:10+02:00",
+      "condition_notes": [
+        "The points step lasted 1.2 s for 5 targets (under 0.5 s each), so the results are unreliable. Consider running another one."
+      ],
+      "conditions": [
+        "points_step_short"
+      ],
+      "device": {
+        "accuracy_threshold_deg": 1.5,
+        "capture_truncated": false,
+        "classifier_distance_measured": true,
+        "classifier_distance_mm": 640.0,
+        "classifier_rate_hz": 200.0,
+        "device_id": 1,
+        "device_label": "Neon A",
+        "dist_lim_mm": 38.0,
+        "gaze_rate_hz": 200.0,
+        "global_shift_applied": false,
+        "lag": {
+          "ci_high_ms": -16.0,
+          "ci_low_ms": -28.0,
+          "head_motion_deg": 31.0,
+          "lag_ms": -22.0,
+          "rejected": 2,
+          "status": "good",
+          "vor_gain": 0.96,
+          "windows": 9
+        },
+        "layout_max_distance_mm": 2100.0,
+        "layout_min_angle_deg": 9.4,
+        "layout_needed_angle_deg": 4.76,
+        "loss_freshness_pct": 0.9,
+        "loss_missing_pct": 0.0,
+        "loss_of_received_pct": 2.4,
+        "loss_registration_pct": 0.4,
+        "loss_tracker_pct": 1.1,
+        "median_acc_deg": 0.64,
+        "median_n": 5,
+        "n_eligible_fixations": 9,
+        "n_expected_samples": 4000,
+        "n_fixations": 14,
+        "n_samples": 4000,
+        "nod_boundary": "marked",
+        "nod_window": [
+          1793000014.0,
+          1793000024.0
+        ],
+        "overall_data_loss_pct": 2.4,
+        "points_window": [
+          1793000000.0,
+          1793000001.2
+        ],
+        "targets": [
+          {
+            "acc_deg": 0.4,
+            "acc_x_deg": 0.27999999999999997,
+            "acc_y_deg": 0.24,
+            "data_loss_pct": 1.2,
+            "fixation_duration_ms": 820.0,
+            "label": "C",
+            "match_distance_mm": 4.4,
+            "matched_fixation": true,
+            "offset_x_mm": 3.2,
+            "offset_y_mm": -2.4000000000000004,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.52,
+            "acc_x_deg": 0.364,
+            "acc_y_deg": 0.312,
+            "data_loss_pct": 2.2,
+            "fixation_duration_ms": 780.0,
+            "label": "TL",
+            "match_distance_mm": 5.720000000000001,
+            "matched_fixation": true,
+            "offset_x_mm": 4.16,
+            "offset_y_mm": -3.12,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.64,
+            "acc_x_deg": 0.4479999999999999,
+            "acc_y_deg": 0.384,
+            "data_loss_pct": 3.2,
+            "fixation_duration_ms": 740.0,
+            "label": "TR",
+            "match_distance_mm": 7.04,
+            "matched_fixation": true,
+            "offset_x_mm": 5.12,
+            "offset_y_mm": -3.84,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.76,
+            "acc_x_deg": 0.5319999999999999,
+            "acc_y_deg": 0.456,
+            "data_loss_pct": 4.2,
+            "fixation_duration_ms": 700.0,
+            "label": "BR",
+            "match_distance_mm": 8.36,
+            "matched_fixation": true,
+            "offset_x_mm": 6.08,
+            "offset_y_mm": -4.5600000000000005,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          },
+          {
+            "acc_deg": 0.88,
+            "acc_x_deg": 0.616,
+            "acc_y_deg": 0.528,
+            "data_loss_pct": 5.2,
+            "fixation_duration_ms": 660.0,
+            "label": "BL",
+            "match_distance_mm": 9.68,
+            "matched_fixation": true,
+            "offset_x_mm": 7.04,
+            "offset_y_mm": -5.28,
+            "rms_deg": 0.12,
+            "rms_x_deg": 0.08,
+            "rms_y_deg": 0.09,
+            "std_deg": 0.23,
+            "std_x_deg": 0.15,
+            "std_y_deg": 0.17
+          }
+        ]
+      },
+      "device_id": 1,
+      "episode_id": "ep-3",
+      "lag_applied_ms": null,
+      "lag_usable": true,
+      "matched": 5,
+      "matches_trusted": false,
+      "number": 4,
+      "surface": {
+        "height_mm": 290.0,
+        "name": "Monitor",
+        "validation_targets": [
+          {
+            "label": "C",
+            "x_norm": 0.5,
+            "y_norm": 0.5
+          },
+          {
+            "label": "TL",
+            "x_norm": 0.2,
+            "y_norm": 0.25
+          },
+          {
+            "label": "TR",
+            "x_norm": 0.8,
+            "y_norm": 0.25
+          },
+          {
+            "label": "BR",
+            "x_norm": 0.8,
+            "y_norm": 0.75
+          },
+          {
+            "label": "BL",
+            "x_norm": 0.2,
+            "y_norm": 0.75
+          }
+        ],
+        "width_mm": 520.0
+      },
+      "total": 5,
+      "usable": false,
+      "verdict": "points_step_short",
+      "verdict_given": "all_matched"
+    }
+  ]
+}

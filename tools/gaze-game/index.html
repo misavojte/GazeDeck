@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GazeDeck: Zachraň Zemi</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; overflow: hidden;
+    font-family: ui-rounded, "Nunito", "Segoe UI", system-ui, sans-serif; }
+  #tags { position: fixed; inset: 0; width: 100vw; height: 100vh; }
+  #stage { position: fixed; border-radius: 36px; overflow: hidden; background: #0b1030; cursor: none; }
+  #stage canvas { display: block; width: 100%; height: 100%; }
+  .meta { position: fixed; display: grid; place-items: center; text-align: center; font-size: 11px;
+    line-height: 1.5; color: #b4b7c9; letter-spacing: .02em; pointer-events: none; user-select: none; }
+  #setup { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(8, 10, 40, .55);
+    z-index: 10; }
+  #setup[hidden], #full[hidden] { display: none; }
+  #full { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(8, 10, 40, .85);
+    z-index: 9; cursor: pointer; color: #fff; text-align: center; }
+  #full b { display: block; font-size: 28px; margin-bottom: 8px; }
+  #full span { font-size: 15px; color: #cfd3f0; }
+  #card { background: #fff; border-radius: 24px; padding: 28px 32px; width: min(560px, 92vw);
+    max-height: 92vh; overflow: auto; box-shadow: 0 20px 60px rgba(0, 0, 40, .4); color: #1b1f3b; }
+  #card h1 { margin: 0 0 4px; font-size: 22px; }
+  #card p { margin: 6px 0 14px; font-size: 14px; color: #555a78; }
+  #card ol { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.5; }
+  #card li { margin-bottom: 12px; }
+  #card input { font: inherit; padding: 5px 8px; border: 1px solid #c5c8de; border-radius: 8px; width: 150px; }
+  #card input.num { width: 80px; }
+  #card table { border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  #card td { padding: 1px 18px 1px 0; }
+  #card td:last-child { text-align: right; font-weight: 700; }
+  #card button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 20px;
+    cursor: pointer; background: #e8e9f6; color: #1b1f3b; }
+  #card button.go { background: #3d5afe; color: #fff; }
+  #card .row { display: flex; gap: 10px; justify-content: flex-end; margin-top: 8px; }
+  #card small { color: #7a7f9c; }
+</style>
+</head>
+<body>
+<svg id="tags" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"></svg>
+<div id="stage"><canvas id="c"></canvas></div>
+<div id="metaL" class="meta"></div>
+<div id="metaR" class="meta"></div>
+
+<div id="full" hidden><div><b>Klikněte pro celou obrazovku</b><span>Hra běží jen na celé obrazovce (nebo F11).</span></div></div>
+
+<div id="setup" hidden>
+  <div id="card">
+    <h1>Nastavení</h1>
+    <p>Stačí jednou pro každou obrazovku. Plochou je celá obrazovka, šest značek po stranách ji označuje.</p>
+    <ol>
+      <li><button id="fs">Na celou obrazovku</button> <small>(nebo F11), aby obraz už neměnil velikost.</small></li>
+      <li>Pravítkem změřte celou šířku obrazu, od levého bílého okraje k pravému:
+        <input id="widthMm" class="num" type="number" min="50" step="1" placeholder="mm"> mm</li>
+      <li>V GazeDecku: Profiles → New → Surface, potom Tags → Auto generate → Generate a vyplňte:
+        <table id="numbers"></table></li>
+      <li>Tags → Manual → Add tag, dvakrát (prostřední značky):
+        <table id="manual"></table></li>
+      <li>Adresa GazeDecku <input id="wsUrl" type="text" value="ws://127.0.0.1:8888">
+        <br>Název plochy <input id="surfaceName" type="text" value="Surface 1"></li>
+    </ol>
+    <div class="row"><button id="play" class="go">Hrát</button></div>
+    <p style="margin:12px 0 0"><small>Klávesy: S nastavení · M myš místo pohledu · H skrýt stav · R smazat dnešní rekord.
+      Bez GazeDecku se hraje myší.</small></p>
+  </div>
+</div>
+
+<script>
+"use strict";
+// ---------------------------------------------------------------------------
+// Save the Earth: a 40 second gaze game. One meteor at a time flies at the
+// Earth; look at it to zap it and the next one comes at once, faster.
+// The page is also the surface: six Tag36h11 tags in the white strips left
+// and right. IDs 0-3 sit where GazeDeck's tag generator places "4"; IDs 4 and
+// 5 are the left and right middle, added by hand in the profile editor.
+// ---------------------------------------------------------------------------
+
+const ROUND_S = 40;            // one round
+const FIX_S = 0.08;            // a fixation this old on a meteor destroys it: an onset check, not a timer
+const LOCK_IN_S = 0.06;        // the beam fades in this fast: lock feedback stays immediate
+const LOCK_OUT_S = 0.25;       // and out this slowly, so a flickering lock never strobes
+const SACCADE_SHARE = 0.06;    // a jump wider than this share of the shorter side is a saccade
+// Difficulty is a staircase: every hit is one step faster, a miss takes
+// several steps back, so each child ends up playing at their own limit.
+const SLOWEST_S = 3.0;         // flight time of the first meteor
+const FASTEST_S = 0.7;         // flight time never goes below this
+const SPEED_UP = 0.95;         // flight time is multiplied by this per step
+const MISS_STEPS = 5;          // steps taken back when a meteor lands
+const NO_GAZE_MS = 2000;        // no valid gaze this long = "Pohled nepřichází" (blinks and glances stay quiet)
+const START_DWELL_S = 1.0;    // gaze on the Earth this long starts a round
+const RESULT_LOCK_MS = 4000;   // the result stays at least this long
+const TAG_SHARE = 0.16;        // tag side, share of the screen's shorter side
+const MARGIN_SHARE = 0.025;    // white margin around a tag (quiet zone needs 0.02)
+const CENTRE = [15, 45];       // the globe faces Europe: lon, lat
+const HOME = [15.5, 49.8];     // a pin on the map; null for none
+
+// Tag36h11 IDs 0-5, bit patterns from libapriltag's tag36h11 family. '1' = white module, '0' = black.
+const TAG_BITS = [
+  ["00000000", "01101010", "00111010", "00110000", "01010000", "00101100", "00001000", "00000000"],
+  ["00000000", "01101100", "00101110", "01111000", "00110000", "01011010", "00010010", "00000000"],
+  ["00000000", "01101110", "00100100", "01000000", "00010010", "00001000", "00011100", "00000000"],
+  ["00000000", "01110010", "00001110", "01001110", "01010010", "01100100", "00110000", "00000000"],
+  ["00000000", "01110100", "01111000", "01011110", "00010100", "01000000", "01000100", "00000000"],
+  ["00000000", "01111000", "01100010", "01101100", "01010110", "00011100", "01011000", "00000000"],
+];
+
+const T = { title: "Zachraň Zemi!", sub: "Sestřel meteority pohledem", start: "Podívej se na Zemi a hra začne",
+  again: "Podívej se na Zemi a hraj znovu",
+  hits: (n) => n === 1 ? "sestřelený meteorit" : n >= 2 && n <= 4 ? "sestřelené meteority" : "sestřelených meteoritů",
+  react: "Tvoje reakce", best: "Dnešní rekord", record: "Nový rekord!", go: "TEĎ!" };
+
+const $ = (id) => document.getElementById(id);
+const canvas = $("c"), ctx = canvas.getContext("2d");
+const TAU = Math.PI * 2, RAD = Math.PI / 180;
+const rnd = (a, b) => a + Math.random() * (b - a);
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+// ---------------------------------------------------------------------------
+// Layout: tags 0-3 as the generator's "4" (TL, TR, BR, BL), tags 4 and 5 at
+// the left and right middle; the game window fills the height between the two
+// white strips.
+// ---------------------------------------------------------------------------
+let L = null;   // { W, H, s, m, stage: {x, y, w, h}, u, cx, cy, R, mr }
+
+function layout() {
+  const W = innerWidth, H = innerHeight, short = Math.min(W, H);
+  const s = 8 * Math.max(2, Math.round(short * TAG_SHARE / 8));   // whole pixels per module
+  const m = Math.round(short * MARGIN_SHARE);
+  const strip = s + 2 * m;
+  const stage = { x: strip, y: 0, w: Math.max(50, W - 2 * strip), h: H };
+  const u = Math.min(stage.h, stage.w) / 100;
+  L = { W, H, s, m, stage, u, cx: stage.w / 2, cy: stage.h / 2, R: 16 * u, mr: 5.2 * u };
+
+  const el = $("stage").style;
+  el.left = stage.x + "px"; el.top = stage.y + "px"; el.width = stage.w + "px"; el.height = stage.h + "px";
+  const dpr = devicePixelRatio || 1;
+  canvas.width = Math.round(stage.w * dpr); canvas.height = Math.round(stage.h * dpr);
+
+  const svg = $("tags");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.replaceChildren();
+  const mid = Math.round((H - s) / 2);
+  const at = [[m, m], [W - m - s, m], [W - m - s, H - m - s], [m, H - m - s], [m, mid], [W - m - s, mid]];
+  L.mid = mid;
+  // Status text lives in the strips, between the middle and bottom tags, clear of both quiet zones.
+  for (const [id, x] of [["metaL", m], ["metaR", W - m - s]]) {
+    const st = $(id).style, top = mid + s + s / 4, bottom = H - m - s - s / 4;
+    st.left = x + "px"; st.width = s + "px"; st.top = top + "px"; st.height = Math.max(0, bottom - top) + "px";
+  }
+  at.forEach(([x, y], id) => {
+    const q = s / 8;
+    for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) {
+      if (TAG_BITS[id][r][c] !== "0") continue;
+      const rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+      rect.setAttribute("x", x + c * q); rect.setAttribute("y", y + r * q);
+      rect.setAttribute("width", q); rect.setAttribute("height", q);
+      svg.appendChild(rect);
+    }
+  });
+  buildBackdrop(); buildEarth(); showNumbers();
+}
+
+// ---------------------------------------------------------------------------
+// Setup card: one ruler measurement gives GazeDeck's millimetre fields.
+// ---------------------------------------------------------------------------
+const store = {
+  get(k, d) { try { return localStorage.getItem("gazegame." + k) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("gazegame." + k, v); } catch { /* private window */ } },
+};
+
+function showNumbers() {
+  const mm = parseFloat($("widthMm").value), k = mm / L.W, ok = mm > 0;
+  const f = (px) => ok ? (Math.round(px * k * 10) / 10).toFixed(1) : "…";
+  const rows = [["Name", $("surfaceName").value], ["Width", f(L.W)], ["Height", f(L.H)], ["Tags", "4"],
+    ["Start ID", "0"], ["Size", f(L.s)], ["Margin X", f(L.m)], ["Margin Y", f(L.m)]];
+  $("numbers").replaceChildren(...rows.map(([a, b]) => {
+    const tr = document.createElement("tr");
+    for (const t of [a, b]) { const td = document.createElement("td"); td.textContent = t; tr.appendChild(td); }
+    return tr;
+  }));
+  const cell = (t) => { const td = document.createElement("td"); td.textContent = t; return td; };
+  $("manual").replaceChildren(...[[4, L.m], [5, L.W - L.m - L.s]].map(([id, x]) => {
+    const tr = document.createElement("tr");
+    tr.append(cell(`ID ${id}`), cell(`X ${f(x)}`), cell(`Y ${f(L.mid)}`), cell(`Size ${f(L.s)}`));
+    return tr;
+  }));
+}
+
+// The tags' millimetres hold only at the size measured in setup, i.e. full screen on this one
+// monitor. Outside it the game is covered and no round starts. F11 counts: the window then
+// fills the screen without document.fullscreenElement.
+const isFull = () => !!document.fullscreenElement || (innerWidth >= screen.width - 2 && innerHeight >= screen.height - 2);
+function syncFull() { $("full").hidden = !$("setup").hidden || isFull(); }
+function goFull() { try { document.documentElement.requestFullscreen?.().catch(() => {}); } catch { /* not allowed here */ } }
+function openSetup(open) { $("setup").hidden = !open; syncFull(); }
+$("full").addEventListener("click", goFull);
+document.addEventListener("fullscreenchange", syncFull);
+$("widthMm").value = store.get("widthMm", "");
+$("wsUrl").value = store.get("wsUrl", "ws://127.0.0.1:8888");
+$("surfaceName").value = store.get("surfaceName", "Surface 1");
+$("widthMm").addEventListener("input", () => { store.set("widthMm", $("widthMm").value); showNumbers(); });
+$("surfaceName").addEventListener("input", () => {
+  store.set("surfaceName", $("surfaceName").value); showNumbers(); applyHello();
+});
+$("wsUrl").addEventListener("change", () => { store.set("wsUrl", $("wsUrl").value); connect(); });
+$("fs").addEventListener("click", goFull);
+$("play").addEventListener("click", () => { store.set("seen", "1"); goFull(); openSetup(false); });
+
+// ---------------------------------------------------------------------------
+// Gaze in: gazedeck-gaze/1. The hello is the schema;
+// every offset is read from it by name. Without a readable stream the mouse
+// is the gaze.
+// ---------------------------------------------------------------------------
+const PROTOCOL = "gazedeck-gaze/1";
+const gaze = { x: 0, y: 0, at: -1e9, has: false, fx: 0, fy: 0, fixAt: 0 };   // viewport px; f* = current fixation's first sample
+const net = { socket: null, gen: 0, hello: null, schema: null, problem: "", forceMouse: false, open: false };
+
+function applyHello() {
+  net.schema = null; net.problem = "";
+  const h = net.hello;
+  if (!h) return;
+  try {
+    if (h.protocol !== PROTOCOL) throw new Error(`posílá protokol ${h.protocol}, hra umí ${PROTOCOL}`);
+    const idx = (list, name) => {
+      const i = Array.isArray(list) ? list.findIndex((f) => f && f.name === name) : -1;
+      if (i < 0) throw new Error(`neposílá pole „${name}“`);
+      return i;
+    };
+    const surfaces = Array.isArray(h.surfaces) ? h.surfaces : [];
+    const name = $("surfaceName").value.trim();
+    const mine = surfaces.findIndex((s) => s.name === name);
+    if (mine < 0) throw new Error(`nemá v profilu plochu „${name}“`);   // never record 0
+    const H = h.header.length, S = h.record.length, rec = H + S * mine;
+    net.schema = { bytes: 8 * (H + S * surfaces.length), x: rec + idx(h.record, "x_norm"),
+      y: rec + idx(h.record, "y_norm"), status: rec + idx(h.record, "status") };
+  } catch (err) { net.problem = err.message; }
+}
+
+function onFrame(buffer) {
+  const sc = net.schema;
+  if (!sc || net.forceMouse || buffer.byteLength !== sc.bytes) return;
+  const f = new Float64Array(buffer);
+  if (f[sc.status] !== 1) return;                    // refused: keep the last point, let it age
+  feedGaze(f[sc.x] * L.W, f[sc.y] * L.H);
+}
+
+// Dispersion fixation detector: a sample farther than a saccade from the
+// fixation's first sample, or after a gap, opens a new fixation.
+function track(x, y, now) {
+  if (!gaze.has || now - gaze.at > 250 || Math.hypot(x - gaze.fx, y - gaze.fy) > SACCADE_SHARE * Math.min(L.W, L.H)) {
+    gaze.fx = x; gaze.fy = y; gaze.fixAt = now;
+  }
+}
+
+// A saccade snaps, a fixation is smoothed: jitter must not shake the beam, a
+// jump must not lag.
+function feedGaze(x, y) {
+  if (!Number.isFinite(x) || !Number.isFinite(y)) return;
+  const now = performance.now(), far = Math.hypot(x - gaze.x, y - gaze.y) > SACCADE_SHARE * Math.min(L.W, L.H);
+  track(x, y, now);
+  if (!gaze.has || far || now - gaze.at > 250) { gaze.x = x; gaze.y = y; }
+  else { gaze.x += (x - gaze.x) * 0.3; gaze.y += (y - gaze.y) * 0.3; }
+  gaze.at = now; gaze.has = true;
+}
+
+function connect() {
+  const gen = ++net.gen;
+  if (net.socket) { try { net.socket.close(); } catch { /* already closed */ } }
+  net.socket = null; net.open = false; net.hello = null; net.schema = null; net.problem = "";
+  let socket;
+  try { socket = new WebSocket($("wsUrl").value.trim()); }
+  catch { setTimeout(() => { if (gen === net.gen) connect(); }, 2000); return; }
+  socket.binaryType = "arraybuffer";
+  net.socket = socket;
+  socket.onopen = () => { if (gen === net.gen) net.open = true; };
+  socket.onmessage = (e) => {
+    if (gen !== net.gen) return;
+    if (typeof e.data !== "string") return onFrame(e.data);
+    let msg; try { msg = JSON.parse(e.data); } catch { return; }
+    if (msg && msg.type === "hello") { net.hello = msg; applyHello(); }
+  };
+  socket.onclose = () => { if (gen === net.gen) net.open = false; if (gen === net.gen) setTimeout(() => { if (gen === net.gen) connect(); }, 1000); };
+}
+
+const usingMouse = () => net.forceMouse || !net.schema;
+addEventListener("mousemove", (e) => {
+  if (!usingMouse()) return;
+  track(e.clientX, e.clientY, performance.now());
+  gaze.x = e.clientX; gaze.y = e.clientY; gaze.at = performance.now(); gaze.has = true;
+});
+// The mouse does not go stale when it rests; a gaze stream does when it stops.
+const gazeFresh = (now) => gaze.has && (usingMouse() || now - gaze.at < 250);
+
+let metaHidden = false;
+// What the operator must fix, or "" while gaze plays (or the operator chose the mouse).
+function issue(now) {
+  if (net.forceMouse) return "";
+  if (!net.open || !net.hello) return "GazeDeck nepřipojen";
+  if (net.problem) return `GazeDeck ${net.problem}`;
+  if (now - gaze.at > NO_GAZE_MS) return "Pohled nepřichází";
+  return "";
+}
+function statusText() {
+  if (net.forceMouse) return "hraje se myší";
+  const p = issue(performance.now());
+  return p ? p + (usingMouse() ? ". Hraje se myší." : ".") : "hraje se pohledem";
+}
+function showMeta() {
+  const l = metaHidden ? "" : statusText(), r = metaHidden ? "" : "S nastavení · M myš · H skrýt";
+  if ($("metaL").textContent !== l) $("metaL").textContent = l;
+  if ($("metaR").textContent !== r) $("metaR").textContent = r;
+}
+
+// ---------------------------------------------------------------------------
+// Sound: a few oscillators, started by the first click or key.
+// ---------------------------------------------------------------------------
+let audio = null;
+function wake() { try { audio ??= new AudioContext(); audio.resume(); } catch { /* no sound */ } }
+addEventListener("pointerdown", wake); addEventListener("keydown", wake);
+
+function tone(f0, f1, dur, type = "sine", vol = 0.15, delay = 0) {
+  if (!audio || audio.state !== "running") return;
+  const t = audio.currentTime + delay, o = audio.createOscillator(), g = audio.createGain();
+  o.type = type; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur);
+  g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+  o.connect(g).connect(audio.destination); o.start(t); o.stop(t + dur);
+}
+const sfx = {
+  zap(n) { const f = 520 * Math.pow(1.03, Math.min(n, 24)); tone(f, f * 2.2, 0.12, "square", 0.07); tone(f * 2, f * 3, 0.1, "sine", 0.1, 0.03); },
+  ouch() { tone(160, 50, 0.35, "sawtooth", 0.16); },
+  tick() { tone(660, 660, 0.09, "sine", 0.12); },
+  go() { tone(880, 1320, 0.25, "triangle", 0.15); },
+  end(record) { [523, 659, 784, record ? 1047 : 784].forEach((f, i) => tone(f, f, 0.22, "triangle", 0.14, i * 0.13)); },
+};
+
+// ---------------------------------------------------------------------------
+// The Earth: a cartoon globe facing Europe, orthographic, coarse coastlines
+// (lon, lat). A point behind the globe is pushed to the limb.
+// ---------------------------------------------------------------------------
+const LAND = [
+  // Eurasia
+  [[-9,37],[-9,43],[-2,43.5],[-1,46],[-4.5,48.5],[2,51],[4,52.5],[8,54],[8.5,57],[10.5,57.5],[10,54],[14,54],
+   [19,54.5],[21,55],[22,58],[28,60],[23,60],[21,61],[25,65.5],[22,65.8],[17,62],[18.5,59.5],[16,56.5],[13,55.5],
+   [11,58.5],[8,58],[5,60],[6,62.5],[13,66.5],[17,69],[25,71],[31,70],[41,67],[36,66.5],[34,64.5],[40,64.5],
+   [44,66.5],[44,68.5],[54,68.5],[60,69.5],[68,68.5],[70,73],[80,73],[88,75.5],[104,77.5],[113,74],[130,71],
+   [140,72.5],[160,70],[170,69.5],[180,68.5],[190,66],[180,62.5],[171,60],[163,58],[162,55],[157,51],[156,57],
+   [155,59.5],[143,59],[135,54.5],[141,53],[140,48],[132,43],[129,41],[127.5,39.5],[129.5,36],[126.5,34.5],
+   [126,37.5],[124.5,40],[121.5,39],[118,39],[122.5,37],[119.5,35],[122,31],[120,27],[114,22.5],[110,21],
+   [108.5,21.5],[106,19],[109,13],[106.5,9],[105,10],[100.5,13.5],[99.5,9],[103.5,1.5],[101,3],[98.5,8],[98,15],
+   [94.5,16],[92,21.5],[89,21.5],[86.5,20],[80,15.5],[80,10],[77.5,8],[75,12],[73,19],[72.5,21],[69,22.5],
+   [67,24.5],[61.5,25],[57,25.5],[56.5,27],[51,28],[50,30],[48,30],[50,27],[51.5,25],[54,24],[56,26],[56.5,24.5],
+   [59.8,22.5],[58.5,20.5],[55,17],[52,16],[45,12.7],[43,12.7],[42.5,16.5],[39,21.5],[35,28],[32.5,30],
+   [34,31.3],[35.5,34],[36,36.5],[32,36.3],[30,36.5],[27.5,37],[26.5,39.5],[29,41],[31,41.2],[35,42],[38,41],
+   [41.5,41.5],[39,44],[37,45.3],[39,47],[35,46],[33.5,44.5],[33,46],[30.5,46.3],[28,43.5],[28,41.5],[26,40.8],
+   [24,40.5],[23.5,38],[22.5,36.5],[21,38.5],[19.5,40.5],[19,42],[16,43.5],[13.5,45.5],[12.3,45.3],[12.5,44],
+   [14,42.5],[16,41.8],[18.5,40],[17,40.5],[16.5,39.5],[17,39],[16,38],[15.8,40],[14,41],[12,42],[10.3,43.8],
+   [8.8,44.4],[7,43.7],[4,43.4],[3,42],[0.5,40.5],[-0.3,39],[-0.5,38],[-2,36.8],[-5.3,36],[-6.5,37]],
+  // Africa
+  [[32.5,29.9],[34,27],[35.5,24],[37,21],[38.5,18],[39.5,15.5],[43,12.5],[43.5,11.5],[51,12],[50.5,9],[47.5,4],
+   [42,-1.5],[39.5,-5],[39.5,-10],[40.5,-15],[35,-20],[35.5,-24],[32.8,-26],[31,-30],[26,-34],[20,-34.8],
+   [18.3,-34],[17.5,-30],[15,-26.5],[14.5,-22],[11.8,-17],[13.5,-12],[13,-8.5],[12,-5],[9,-1],[9.5,3.5],
+   [8.5,4.5],[5,6],[1,6],[-4,5],[-7.5,4.5],[-11,6.5],[-13.3,9],[-15,11],[-17.5,14.7],[-16.3,19],[-17,21],
+   [-16,24],[-13,27.7],[-10,29.5],[-9.5,32],[-6.5,34],[-5.5,35.9],[-2,35.2],[3,36.8],[10,37.2],[11,36.8],
+   [10.3,34],[11,33.2],[15,32.3],[19,30.3],[20,31],[20,32.7],[23,32.5],[25,31.6],[29,30.9],[31,31.5],[32.3,31.2]],
+  // Great Britain, Ireland, Iceland, Sicily, Madagascar
+  [[-5.5,50],[1.3,51.2],[1.7,52.7],[0,53.5],[-1.5,55],[-2,56],[-2,57.6],[-3.5,58.6],[-5,58.5],[-6,56.5],[-5,55],
+   [-3,54],[-4.5,53.2],[-4.5,52],[-5,51.7],[-3,51.3]],
+  [[-10,51.8],[-6.2,52.2],[-6,54],[-6.3,55.2],[-8.3,55.2],[-10,54],[-9.5,53]],
+  [[-24,65.5],[-22,64],[-18,63.4],[-14,64.6],[-14.5,66],[-18,66.4],[-22,66.3]],
+  [[12.5,38],[15.5,38.2],[15.2,36.7],[12.6,37.6]],
+  [[49.3,-12],[50.4,-15.5],[47.5,-24.8],[44,-25],[43.5,-21.5],[44.5,-16.2],[47.5,-14.5]],
+  // North America
+  [[-55,47],[-60,46],[-66,44.5],[-70,42],[-74,40.5],[-76,35],[-81,31.5],[-80,25.5],[-82.5,28],[-84,30],[-90,29.5],
+   [-97,27.5],[-97.5,21.5],[-94,18.5],[-90.5,21],[-87,21.3],[-88,16],[-83.5,15],[-83.5,10.5],[-85.5,10],[-92,14.5],
+   [-105,20],[-110,23.5],[-115,31],[-124,40],[-125,48.5],[-135,58],[-150,60.5],[-165,61],[-166,68],[-156,71],
+   [-130,70],[-115,68.5],[-95,68.5],[-82,69],[-80,63],[-93,59],[-83,55],[-79.5,51.5],[-77,56.5],[-78,62.3],
+   [-70,61.5],[-65,60],[-61.5,56.5],[-56,52.5]],
+  // South America
+  [[-77.5,8.5],[-72,12],[-62,10.5],[-60,8.5],[-51,4],[-50,0],[-44,-2.5],[-35,-5.5],[-35,-8],[-39,-13.5],[-41,-22],
+   [-48,-25.5],[-53.5,-34],[-58,-38.5],[-65,-42],[-68,-52.5],[-74,-51],[-73,-37],[-70.5,-18],[-76,-14],[-81,-5],
+   [-80,1]],
+];
+const ICE = [   // Greenland
+  [[-45,60],[-42,62.5],[-36,65.5],[-25,69],[-22,72],[-20,76],[-17,80],[-30,83.5],[-45,82.5],[-60,82],[-70,78],
+   [-66,76],[-58,75],[-54,70],[-52,65],[-48,61]],
+];
+const LAKES = [ // Caspian Sea
+  [[47,45],[51,47],[53.5,45],[51,42],[53.5,40],[54,37],[50,37],[49,40],[47.5,43]],
+];
+const SAND = [  // Sahara, Arabia: painted inside the land only
+  [[-17,30],[-17,19],[-8,16.5],[10,15],[30,15.5],[38,18],[35,30],[20,32.5],[10,33],[0,33.5]],
+  [[36,30],[44,13],[55,17],[60,22],[50,30]],
+];
+
+function projector() {
+  const s0 = Math.sin(CENTRE[1] * RAD), c0 = Math.cos(CENTRE[1] * RAD);
+  return (lon, lat) => {
+    const l = (lon - CENTRE[0]) * RAD, p = lat * RAD, cp = Math.cos(p), sp = Math.sin(p), cl = Math.cos(l);
+    let x = cp * Math.sin(l), y = c0 * sp - s0 * cp * cl;
+    if (s0 * sp + c0 * cp * cl < 0) { const n = Math.hypot(x, y) || 1; x /= n; y /= n; }
+    return [x, -y];
+  };
+}
+
+function shape(polys, proj) {
+  const path = new Path2D();
+  for (const poly of polys) {
+    const pts = [];
+    poly.forEach(([lon, lat], i) => {
+      let [nlon, nlat] = poly[(i + 1) % poly.length];
+      nlon = lon + ((nlon - lon + 540) % 360) - 180;          // the short way round
+      const steps = Math.max(1, Math.ceil(Math.max(Math.abs(nlon - lon), Math.abs(nlat - lat)) / 5));
+      for (let k = 0; k < steps; k++) pts.push(proj(lon + (nlon - lon) * k / steps, lat + (nlat - lat) * k / steps));
+    });
+    // Rounded coast: each vertex is a control point, the curve runs through the edge midpoints.
+    const n = pts.length, half = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    path.moveTo(...half(pts[n - 1], pts[0]));
+    for (let i = 0; i < n; i++) path.quadraticCurveTo(...pts[i], ...half(pts[i], pts[(i + 1) % n]));
+    path.closePath();
+  }
+  return path;
+}
+
+let earthImg = null, backdrop = null;
+
+function buildEarth() {
+  const dpr = devicePixelRatio || 1, R = L.R, size = Math.ceil((2 * R + 4) * dpr);
+  earthImg = document.createElement("canvas");
+  earthImg.width = earthImg.height = size;
+  const g = earthImg.getContext("2d"), proj = projector();
+  g.translate(size / 2, size / 2); g.scale(R * dpr, R * dpr);       // unit globe
+  g.save();
+  g.beginPath(); g.arc(0, 0, 1, 0, TAU); g.clip();
+  const sea = g.createRadialGradient(-0.35, -0.4, 0.1, 0, 0, 1.05);
+  sea.addColorStop(0, "#6fd6ff"); sea.addColorStop(0.6, "#2f9bf0"); sea.addColorStop(1, "#1a5fc4");
+  g.fillStyle = sea; g.fillRect(-1, -1, 2, 2);
+  const land = shape(LAND, proj);
+  g.lineJoin = "round"; g.lineWidth = 0.016;
+  g.fillStyle = "#63d471"; g.strokeStyle = "#2f9e4f"; g.fill(land); g.stroke(land);
+  g.save(); g.clip(land); g.fillStyle = "#f1d886"; g.fill(shape(SAND, proj)); g.restore();
+  const ice = shape(ICE, proj);
+  g.fillStyle = "#f4fbff"; g.strokeStyle = "#b9dcf2"; g.fill(ice); g.stroke(ice);
+  const lakes = shape(LAKES, proj);
+  g.fillStyle = "#3fa2f2"; g.strokeStyle = "#2f9e4f"; g.lineWidth = 0.012; g.fill(lakes); g.stroke(lakes);
+  if (HOME) {
+    const [x, y] = proj(HOME[0], HOME[1]);
+    g.fillStyle = "#fff"; g.beginPath(); g.arc(x, y, 0.05, 0, TAU); g.fill();
+    g.fillStyle = "#ff3d6e"; g.beginPath(); g.arc(x, y, 0.032, 0, TAU); g.fill();
+  }
+  const shade = g.createRadialGradient(-0.3, -0.35, 0.5, 0, 0, 1);   // night side, lower right
+  shade.addColorStop(0, "rgba(0,0,40,0)"); shade.addColorStop(1, "rgba(0,0,50,0.45)");
+  g.fillStyle = shade; g.fillRect(-1, -1, 2, 2);
+  const shine = g.createRadialGradient(-0.45, -0.5, 0, -0.45, -0.5, 0.6);
+  shine.addColorStop(0, "rgba(255,255,255,0.4)"); shine.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = shine; g.fillRect(-1, -1, 2, 2);
+  g.restore();
+  g.lineWidth = 0.035; g.strokeStyle = "#143a8c"; g.beginPath(); g.arc(0, 0, 1, 0, TAU); g.stroke();
+}
+
+function buildBackdrop() {
+  const dpr = devicePixelRatio || 1, { w, h } = L.stage;
+  backdrop = document.createElement("canvas");
+  backdrop.width = canvas.width; backdrop.height = canvas.height;
+  const g = backdrop.getContext("2d");
+  g.scale(dpr, dpr);
+  const sky = g.createLinearGradient(0, 0, w, h);
+  sky.addColorStop(0, "#0a0f33"); sky.addColorStop(0.55, "#1b1150"); sky.addColorStop(1, "#33104f");
+  g.fillStyle = sky; g.fillRect(0, 0, w, h);
+  for (const [x, y, r, col] of [[0.15, 0.2, 0.5, "rgba(64,120,255,0.22)"], [0.85, 0.8, 0.55, "rgba(255,70,170,0.18)"],
+    [0.8, 0.12, 0.3, "rgba(80,230,220,0.12)"]]) {
+    const neb = g.createRadialGradient(x * w, y * h, 0, x * w, y * h, r * Math.max(w, h));
+    neb.addColorStop(0, col); neb.addColorStop(1, "rgba(0,0,0,0)");
+    g.fillStyle = neb; g.fillRect(0, 0, w, h);
+  }
+  stars = Array.from({ length: 110 }, () => ({ x: rnd(0, w), y: rnd(0, h), r: rnd(0.5, 1.9), p: rnd(0, TAU), s: rnd(0.6, 2.2) }));
+}
+let stars = [];
+
+// ---------------------------------------------------------------------------
+// The game
+// ---------------------------------------------------------------------------
+const game = { mode: "idle", t: 0, left: 0, hits: 0, missed: 0, rtSum: 0, meteor: null, lastAngle: rnd(0, TAU),
+  startDwell: 0, lockUntil: 0, mood: "", moodUntil: 0, shake: 0, record: false, particles: [], rings: [], shots: [] };
+
+const todayKey = () => "best." + new Date().toISOString().slice(0, 10);
+const bestToday = () => parseInt(store.get(todayKey(), "0"), 10) || 0;
+
+function spawn(now) {
+  const { cx, cy, R, mr, stage } = L;
+  // At least a quarter turn from the last one: every meteor needs a new saccade.
+  const a = game.lastAngle + rnd(TAU * 0.25, TAU * 0.75);
+  game.lastAngle = a;
+  const ry = stage.h / 2 - mr * 1.9, rx = Math.min(stage.w / 2 - mr * 1.9, ry * 1.5);
+  const x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a);
+  const d = Math.hypot(x - cx, y - cy), travel = Math.max(FASTEST_S, SLOWEST_S * Math.pow(SPEED_UP, game.level));
+  const speed = (d - R - mr * 0.6) / travel;
+  game.meteor = { x, y, vx: (cx - x) / d * speed, vy: (cy - y) / d * speed, born: now, lock: 0, spin: rnd(-2, 2),
+    rot: rnd(0, TAU), rock: Array.from({ length: 9 }, () => rnd(0.78, 1.08)) };
+}
+
+function burst(x, y, n, colours, power) {
+  for (let i = 0; i < n; i++) {
+    const a = rnd(0, TAU), v = rnd(0.3, 1) * power * L.u;
+    game.particles.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, fade: rnd(1.4, 2.6),
+      r: rnd(0.5, 1.3) * L.u, col: colours[i % colours.length], rot: rnd(0, TAU) });
+  }
+  game.rings.push({ x, y, life: 1 });
+}
+
+function begin(now) { game.mode = "countdown"; game.t = 0; game.startDwell = 0; game.tick = -1; }
+
+function finish(now) {
+  game.mode = "result"; game.meteor = null; game.lockUntil = now + RESULT_LOCK_MS; game.startDwell = 0;
+  game.record = game.hits > bestToday();
+  if (game.record) store.set(todayKey(), String(game.hits));
+  sfx.end(game.record);
+  if (game.record) for (let i = 0; i < 5; i++) burst(rnd(0.2, 0.8) * L.stage.w, rnd(0.15, 0.5) * L.stage.h, 16, ["#ffe066", "#ff7ab8", "#7ad7ff"], 26);
+}
+
+function update(dt, now) {
+  const { cx, cy, R, mr, stage, u } = L;
+  const fresh = gazeFresh(now), gx = gaze.x - stage.x, gy = gaze.y - stage.y;
+
+  if (game.mode === "idle" || game.mode === "result") {
+    const onEarth = fresh && now > game.lockUntil && Math.hypot(gx - cx, gy - cy) < R * 1.35;
+    game.startDwell = clamp(game.startDwell + (onEarth ? dt : -1.5 * dt), 0, START_DWELL_S);
+    if (game.startDwell >= START_DWELL_S && $("setup").hidden && $("full").hidden) begin(now);
+  } else if (game.mode === "countdown") {
+    game.t += dt;
+    const n = Math.floor(game.t / 0.7);
+    if (n !== game.tick) { game.tick = n; n < 3 ? sfx.tick() : sfx.go(); }
+    if (n >= 3) {
+      Object.assign(game, { mode: "play", left: ROUND_S, hits: 0, missed: 0, rtSum: 0, t: 0, level: 0 });
+      spawn(now);
+    }
+  } else if (game.mode === "play") {
+    game.left -= dt; game.t += dt;
+    const m = game.meteor;
+    m.x += m.vx * dt; m.y += m.vy * dt; m.rot += m.spin * dt;
+    // Gaze is a degree or two off, more toward the edges, and a saccade often
+    // lands short. With one meteor at a time the question is only "did the
+    // eyes go its way": the gaze counts when it left the Earth within 30 deg of
+    // the meteor's bearing, at any distance, or sits near the rock itself.
+    const turn = Math.atan2(gy - cy, gx - cx) - Math.atan2(m.y - cy, m.x - cx);
+    const off = Math.abs(Math.atan2(Math.sin(turn), Math.cos(turn)));
+    const out = Math.hypot(gx - cx, gy - cy);
+    const on = fresh && ((out > R * 1.3 && off < 30 * RAD) || Math.hypot(gx - m.x, gy - m.y) < Math.max(mr * 2.3, 12 * u));
+    // Lock shows at once; the hit waits for a fixation, so sweeping the eyes around never scores.
+    m.lock = clamp(m.lock + (on ? dt / LOCK_IN_S : -dt / LOCK_OUT_S), 0, 1);
+    if (on && now - gaze.fixAt >= FIX_S * 1000) {
+      // Reaction = the saccade's landing, not the confirmation.
+      game.hits++; game.level++; game.rtSum += (Math.max(gaze.fixAt, m.born) - m.born) / 1000;
+      burst(m.x, m.y, 18, ["#ffe066", "#ffb347", "#fff", "#7ad7ff"], 34);
+      game.shots.push({ x: m.x, y: m.y, life: m.lock });   // the beam fades out, never vanishes in one frame
+      game.mood = "happy"; game.moodUntil = now + 350; sfx.zap(game.hits);
+      spawn(now);
+    } else if (Math.hypot(m.x - cx, m.y - cy) <= R + mr * 0.6) {
+      game.missed++; game.shake = 1; game.level = Math.max(0, game.level - MISS_STEPS);
+      burst(m.x, m.y, 14, ["#ff6b4a", "#ffb347", "#6b4a3a"], 22);
+      game.mood = "ouch"; game.moodUntil = now + 700; sfx.ouch();
+      spawn(now);
+    }
+    if (game.left <= 0) finish(now);
+  }
+
+  game.shake = Math.max(0, game.shake - dt * 3);
+  for (const p of game.particles) { p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 0.96; p.vy *= 0.96; p.life -= dt * p.fade; p.rot += dt * 4; }
+  game.particles = game.particles.filter((p) => p.life > 0);
+  for (const r of game.rings) r.life -= dt * 2.6;
+  for (const b of game.shots) b.life -= dt / LOCK_OUT_S;
+  game.shots = game.shots.filter((b) => b.life > 0);
+  game.rings = game.rings.filter((r) => r.life > 0);
+}
+
+// ---------------------------------------------------------------------------
+// Drawing
+// ---------------------------------------------------------------------------
+function text(str, x, y, size, colour = "#fff", weight = 800, alpha = 1, align = "center") {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.font = `${weight} ${size}px ui-rounded, "Nunito", "Segoe UI", system-ui, sans-serif`;
+  ctx.textAlign = align; ctx.textBaseline = "middle";
+  ctx.shadowColor = "rgba(0,0,30,0.6)"; ctx.shadowBlur = size * 0.25; ctx.shadowOffsetY = size * 0.06;
+  ctx.fillStyle = colour; ctx.fillText(str, x, y);
+  ctx.restore();
+}
+
+function star(x, y, r, rot) {
+  ctx.beginPath();
+  for (let i = 0; i < 8; i++) {
+    const a = rot + i * TAU / 8, rr = i % 2 ? r * 0.42 : r;
+    ctx.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr);
+  }
+  ctx.closePath(); ctx.fill();
+}
+
+function drawEarth(now) {
+  const { cx, cy, R, u, stage } = L;
+  const halo = ctx.createRadialGradient(cx, cy, R * 0.9, cx, cy, R * 1.5);
+  halo.addColorStop(0, "rgba(120,210,255,0.55)"); halo.addColorStop(1, "rgba(120,210,255,0)");
+  ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(cx, cy, R * 1.5, 0, TAU); ctx.fill();
+  ctx.drawImage(earthImg, cx - R - 2, cy - R - 2, 2 * R + 4, 2 * R + 4);
+
+  // The face sits on Africa so Europe stays in view. The eyes follow the gaze.
+  const mood = now < game.moodUntil ? game.mood : "";
+  let dx = 0, dy = 0;
+  if (gazeFresh(now)) {
+    const vx = gaze.x - stage.x - cx, vy = gaze.y - stage.y - (cy + R * 0.42), n = Math.hypot(vx, vy) || 1;
+    const reach = Math.min(1, n / (R * 1.2));
+    dx = vx / n * reach; dy = vy / n * reach;
+  }
+  const blink = (now % 4200) < 130;
+  for (const side of [-1, 1]) {
+    const ex = cx + side * R * 0.24, ey = cy + R * 0.42, er = R * 0.17;
+    ctx.fillStyle = "#fff"; ctx.strokeStyle = "#143a8c"; ctx.lineWidth = R * 0.03;
+    ctx.beginPath();
+    if (blink || mood === "ouch") ctx.ellipse(ex, ey, er, er * 0.14, 0, 0, TAU); else ctx.arc(ex, ey, er, 0, TAU);
+    ctx.fill(); ctx.stroke();
+    if (!blink && mood !== "ouch") {
+      ctx.fillStyle = "#16204f"; ctx.beginPath(); ctx.arc(ex + dx * er * 0.48, ey + dy * er * 0.48, er * 0.5, 0, TAU); ctx.fill();
+      ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(ex + dx * er * 0.48 - er * 0.16, ey + dy * er * 0.48 - er * 0.18, er * 0.15, 0, TAU); ctx.fill();
+    }
+  }
+  ctx.strokeStyle = "#143a8c"; ctx.lineWidth = R * 0.045; ctx.lineCap = "round"; ctx.fillStyle = "#7a1f3d";
+  ctx.beginPath();
+  if (mood === "ouch") { ctx.ellipse(cx, cy + R * 0.76, R * 0.07, R * 0.09, 0, 0, TAU); ctx.fill(); }
+  else ctx.arc(cx, cy + R * (mood === "happy" ? 0.6 : 0.62), R * (mood === "happy" ? 0.2 : 0.15), TAU * 0.07, TAU * 0.43);
+  ctx.stroke();
+}
+
+function drawMeteor(m, now) {
+  const { mr, cx, cy, R, u } = L, speed = Math.hypot(m.vx, m.vy) || 1, bx = -m.vx / speed, by = -m.vy / speed;
+  // The beam grows out of the Earth and lights the rock from behind, following the lock level.
+  if (m.lock > 0.01) beam(m.x, m.y, m.lock);
+  // Flame tail, flickering.
+  const len = mr * (2.6 + 0.5 * Math.sin(now / 40)), px = -by, py = bx;
+  const tail = ctx.createLinearGradient(m.x, m.y, m.x + bx * len, m.y + by * len);
+  tail.addColorStop(0, "rgba(255,225,120,0.95)"); tail.addColorStop(0.45, "rgba(255,120,50,0.6)"); tail.addColorStop(1, "rgba(255,60,60,0)");
+  ctx.fillStyle = tail;
+  ctx.beginPath(); ctx.moveTo(m.x + px * mr * 0.9, m.y + py * mr * 0.9);
+  ctx.lineTo(m.x + bx * len, m.y + by * len); ctx.lineTo(m.x - px * mr * 0.9, m.y - py * mr * 0.9); ctx.closePath(); ctx.fill();
+  // The rock.
+  ctx.save(); ctx.translate(m.x, m.y); ctx.rotate(m.rot);
+  ctx.beginPath();
+  m.rock.forEach((r, i) => { const a = i * TAU / m.rock.length; ctx.lineTo(Math.cos(a) * mr * r, Math.sin(a) * mr * r); });
+  ctx.closePath();
+  const rock = ctx.createRadialGradient(-mr * 0.3, -mr * 0.3, mr * 0.1, 0, 0, mr * 1.1);
+  rock.addColorStop(0, "#c9a48c"); rock.addColorStop(1, "#6b4a3a");
+  ctx.fillStyle = rock; ctx.strokeStyle = "#3d2a22"; ctx.lineWidth = mr * 0.1; ctx.lineJoin = "round"; ctx.fill(); ctx.stroke();
+  if (m.lock > 0.01) { ctx.globalAlpha = m.lock; ctx.strokeStyle = "#fff"; ctx.stroke(); ctx.globalAlpha = 1; }
+  ctx.fillStyle = "rgba(60,40,30,0.55)";
+  for (const [x, y, r] of [[0.25, -0.2, 0.2], [-0.3, 0.25, 0.15], [0.1, 0.4, 0.1]]) { ctx.beginPath(); ctx.arc(x * mr, y * mr, r * mr, 0, TAU); ctx.fill(); }
+  ctx.restore();
+}
+
+// Cartoon beam: a bright line with a glow and a white core, plus a glow and white rim on the
+// rock. Opacity and width follow the lock level, so a flickering lock fades instead of strobing.
+function beam(x, y, k) {
+  const { cx, cy, R, u, mr } = L, d = Math.hypot(x - cx, y - cy) || 1;
+  ctx.save();
+  ctx.globalAlpha = k; ctx.lineCap = "round"; ctx.shadowColor = "#7af7ff"; ctx.shadowBlur = 2.5 * u;
+  ctx.strokeStyle = "rgb(160,250,255)"; ctx.lineWidth = (0.8 + 1.0 * k) * u;
+  ctx.beginPath(); ctx.moveTo(cx + (x - cx) / d * R, cy + (y - cy) / d * R); ctx.lineTo(x, y); ctx.stroke();
+  ctx.strokeStyle = "#fff"; ctx.lineWidth = 0.35 * u; ctx.stroke();
+  ctx.restore();
+  const glow = ctx.createRadialGradient(x, y, mr * 0.6, x, y, mr * 2.2);
+  glow.addColorStop(0, `rgba(160,250,255,${0.8 * k})`); glow.addColorStop(1, "rgba(160,250,255,0)");
+  ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(x, y, mr * 2.2, 0, TAU); ctx.fill();
+}
+
+function drawStartRing(now) {
+  const { cx, cy, R, u } = L, k = game.startDwell / START_DWELL_S;
+  ctx.lineCap = "round"; ctx.lineWidth = 1.3 * u;
+  ctx.strokeStyle = `rgba(255,255,255,${0.16 + 0.1 * Math.sin(now / 300)})`;
+  ctx.beginPath(); ctx.arc(cx, cy, R * 1.28, 0, TAU); ctx.stroke();
+  if (k > 0) { ctx.strokeStyle = "#ffe066"; ctx.beginPath(); ctx.arc(cx, cy, R * 1.28, -TAU / 4, -TAU / 4 + TAU * k); ctx.stroke(); }
+}
+
+function draw(now) {
+  const dpr = devicePixelRatio || 1, { cx, cy, R, u, stage } = L;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.drawImage(backdrop, 0, 0, stage.w, stage.h);
+  ctx.fillStyle = "#fff";
+  for (const s of stars) { ctx.globalAlpha = 0.35 + 0.6 * Math.abs(Math.sin(now / 1000 * s.s + s.p)); ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, TAU); ctx.fill(); }
+  ctx.globalAlpha = 1;
+
+  ctx.save();
+  if (game.shake > 0) ctx.translate(rnd(-1, 1) * game.shake * 1.6 * u, rnd(-1, 1) * game.shake * 1.6 * u);
+
+  if (game.mode === "idle" || game.mode === "result") drawStartRing(now);
+  drawEarth(now);
+  for (const b of game.shots) beam(b.x, b.y, b.life);
+  if (game.meteor) drawMeteor(game.meteor, now);
+
+  for (const r of game.rings) {
+    ctx.strokeStyle = `rgba(255,240,180,${r.life})`; ctx.lineWidth = 0.8 * u * r.life;
+    ctx.beginPath(); ctx.arc(r.x, r.y, (1 - r.life) * 14 * u + 2 * u, 0, TAU); ctx.stroke();
+  }
+  for (const p of game.particles) { ctx.globalAlpha = clamp(p.life, 0, 1); ctx.fillStyle = p.col; star(p.x, p.y, p.r * (0.6 + p.life), p.rot); }
+  ctx.globalAlpha = 1;
+
+  // Where the page thinks the eyes are: a soft glow, never a sharp cursor.
+  if (gazeFresh(now)) {
+    const gx = gaze.x - stage.x, gy = gaze.y - stage.y;
+    const glow = ctx.createRadialGradient(gx, gy, 0, gx, gy, 7 * u);
+    glow.addColorStop(0, "rgba(255,255,255,0.22)"); glow.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(gx, gy, 7 * u, 0, TAU); ctx.fill();
+  }
+  ctx.restore();
+
+  // An operator issue takes the prompt's place under the Earth, steady and amber, in every mode.
+  const problem = issue(now);
+  if (problem) text(problem, cx, cy + R + (game.mode === "result" ? 11.5 + (game.hits ? 2 : 1) * 5.5 + 1.5 : 12) * u, 4.2 * u, "#ffb347", 800);
+  if (game.mode === "idle") {
+    text(T.title, cx, cy - R - 21 * u, 10 * u, "#ffe066");
+    text(T.sub, cx, cy - R - 12 * u, 4 * u, "#cfe6ff", 700);
+    if (!problem) text(T.start, cx, cy + R + 12 * u, 4.2 * u, "#fff", 700, 0.75 + 0.25 * Math.sin(now / 350));
+    if (bestToday()) text(`${T.best}: ${bestToday()}`, cx, cy + R + 19 * u, 3.2 * u, "#cfe6ff", 700);
+  } else if (game.mode === "countdown") {
+    const n = Math.floor(game.t / 0.7), f = (game.t / 0.7) % 1;
+    text(n < 3 ? String(3 - n) : T.go, cx, cy - R - 17 * u, (13 + 5 * (1 - f)) * u, "#ffe066", 800, 1 - f * 0.5);
+  } else if (game.mode === "play") {
+    text(`★ ${game.hits}`, 6 * u, 7 * u, 6 * u, "#ffe066", 800, 1, "left");
+    const w = stage.w * 0.4, x = cx - w / 2, h = 1.8 * u, y = 7 * u - h / 2, k = clamp(game.left / ROUND_S, 0, 1);
+    ctx.fillStyle = "rgba(255,255,255,0.18)"; ctx.beginPath(); ctx.roundRect(x, y, w, h, h / 2); ctx.fill();
+    ctx.fillStyle = game.left < 8 ? "#ff8a5c" : "#7ad7ff"; ctx.beginPath(); ctx.roundRect(x, y, Math.max(h, w * k), h, h / 2); ctx.fill();
+  } else {
+    text(String(game.hits), cx, cy - R - 22 * u, 15 * u, "#ffe066");
+    text(T.hits(game.hits), cx, cy - R - 11 * u, 4.2 * u, "#fff", 700);
+    const lines = [];
+    if (game.hits) lines.push(`${T.react}: ${(game.rtSum / game.hits).toFixed(2).replace(".", ",")} s`);
+    lines.push(game.record ? T.record : `${T.best}: ${bestToday()}`);
+    lines.forEach((l, i) => text(l, cx, cy + R + (11.5 + i * 5.5) * u, 3.8 * u, i === lines.length - 1 && game.record ? "#ff9ad1" : "#cfe6ff", 700));
+    if (now > game.lockUntil && !problem) text(T.again, cx, cy + R + (11.5 + lines.length * 5.5 + 1.5) * u, 3.4 * u, "#fff", 700, 0.7 + 0.3 * Math.sin(now / 350));
+  }
+  showMeta();
+}
+
+// ---------------------------------------------------------------------------
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  update(dt, now); draw(now);
+  requestAnimationFrame(frame);
+}
+
+addEventListener("keydown", (e) => {
+  if (e.target instanceof HTMLInputElement) return;
+  const k = e.key.toLowerCase();
+  if (k === "s") openSetup($("setup").hidden);
+  else if (k === "m") net.forceMouse = !net.forceMouse;
+  else if (k === "h") metaHidden = !metaHidden;
+  else if (k === "r") { store.set(todayKey(), "0"); }
+  else if (k === "escape") openSetup(false);
+});
+addEventListener("resize", () => { layout(); syncFull(); });
+
+layout();
+openSetup(store.get("seen", "") !== "1");   // also shows the fullscreen gate when needed
+connect();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

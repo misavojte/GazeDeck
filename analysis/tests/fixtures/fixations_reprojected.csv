@@ -1,0 +1,7 @@
+stimulus,participant,timestamp,duration,eyemovementtype,AOI,X,Y,fixation_id,surface
+Session,golden,0.0,995.0,Fixation,,58.1,48.8,1,Wall
+Session,golden,995.0,25.0,NotClassified,,97.7,70.5,,Wall
+Session,golden,1020.0,995.0,Fixation,,149.7,98.6,2,Wall
+Session,golden,2015.0,25.0,NotClassified,,185.2,119.6,,Wall
+Session,golden,2040.0,860.1,Fixation,,237.0,148.0,3,Wall
+Session,golden,2900.1,140.0,SurfaceLoss,,,,,

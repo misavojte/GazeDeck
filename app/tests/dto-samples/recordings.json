@@ -1,0 +1,1360 @@
+{
+  "battery_closed": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 2,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": {
+          "age_at_stop_s": 25.0,
+          "age_s": 5,
+          "charging": null,
+          "level_pct": 4,
+          "wall_ts": 1790842330.0
+        }
+      },
+      {
+        "device_id": 2,
+        "label": "G3 lab",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "battery_closed",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        },
+        {
+          "complete": true,
+          "device_id": 2,
+          "io_failures": 0,
+          "label": "G3 lab",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "battery_closed",
+    "name": "battery_closed",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/battery_closed",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        },
+        {
+          "device": "G3 lab",
+          "device_id": 2,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-battery_closed",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "battery_lost": {
+    "analysis_refusal": null,
+    "closed": false,
+    "complete": null,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "battery_lost",
+    "duration_s": null,
+    "footer_error": null,
+    "integrity": null,
+    "journal_complete": false,
+    "label": "battery_lost",
+    "name": "battery_lost",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/battery_lost",
+    "problems": [
+      "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing."
+    ],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-battery_lost",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "battery_unclosed": {
+    "analysis_refusal": null,
+    "closed": false,
+    "complete": null,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": {
+          "age_at_stop_s": null,
+          "age_s": 0,
+          "charging": true,
+          "level_pct": 37,
+          "wall_ts": 1790842290.0
+        }
+      }
+    ],
+    "dir_name": "battery_unclosed",
+    "duration_s": null,
+    "footer_error": null,
+    "integrity": null,
+    "journal_complete": true,
+    "label": "battery_unclosed",
+    "name": "battery_unclosed",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/battery_unclosed",
+    "problems": [
+      "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing."
+    ],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-battery_unclosed",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "battery_unreadable": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "battery_unreadable",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": null,
+    "label": "battery_unreadable",
+    "name": "battery_unreadable",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/battery_unreadable",
+    "problems": [
+      "journal.jsonl.zst is unreadable: battery readings unknown. expected ident at line 1 column 2"
+    ],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "journal.jsonl.zst is unreadable: battery readings unknown. expected ident at line 1 column 2",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "journal.jsonl.zst is unreadable: battery readings unknown. expected ident at line 1 column 2",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-battery_unreadable",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "datasheet_g3": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [
+      "G3 lab"
+    ],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "G3 lab",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "datasheet_g3",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "G3 lab",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "datasheet_g3",
+    "name": "datasheet_g3",
+    "next_label": "datasheet_g4",
+    "other_format": null,
+    "path": "<ROOT>/sessions/datasheet_g3",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "G3 lab",
+          "device_id": 1,
+          "reasons": [
+            "G3 lab: solved under datasheet camera values, not the unit's own calibration. The surface coordinates carry the datasheet's error.",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "G3 lab: solved under datasheet camera values, not the unit's own calibration. The surface coordinates carry the datasheet's error.",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-datasheet_g3",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "export_old_format": {
+    "analysis_refusal": "This recording is in format 5.3 and this build reads only format 1.0: GazeDeck is alpha and reads no other format. It was recorded by GazeDeck 0.5.3, build abc1234; export it with that version.",
+    "closed": true,
+    "complete": true,
+    "counts_at_start": true,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "export_old_format",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": null,
+    "label": "export_old_format",
+    "name": "export_old_format",
+    "next_label": null,
+    "other_format": "5.3",
+    "path": "<ROOT>/sessions/export_old_format",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "This recording is in format 5.3 and this build reads only format 1.0: GazeDeck is alpha and reads no other format.",
+    "quality": null,
+    "session_id": "case-export_old_format",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "integrity_incomplete": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": false,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "integrity_incomplete",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": false,
+          "device_id": 1,
+          "io_failures": 3,
+          "label": "Neon A",
+          "lost_before_writing": 2,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": false,
+      "journal_io_failures": 1,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "integrity_incomplete",
+    "name": "integrity_incomplete",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/integrity_incomplete",
+    "problems": [
+      "Neon A: 3 disk writes failed, data lost before writing",
+      "journal: 1 row not written"
+    ],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: 3 disk writes failed, data lost before writing",
+            "journal: 1 row not written",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "Neon A: 3 disk writes failed, data lost before writing",
+        "journal: 1 row not written",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-integrity_incomplete",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "integrity_unknown": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": null,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "integrity_unknown",
+    "duration_s": null,
+    "footer_error": null,
+    "integrity": null,
+    "journal_complete": true,
+    "label": "integrity_unknown",
+    "name": "integrity_unknown",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/integrity_unknown",
+    "problems": [
+      "footer.json states no completeness: see footer.json"
+    ],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "footer.json states no completeness: see footer.json",
+            "Neon A: footer.json has no gaze data loss counts, so how many recorded gaze samples the tracker marked invalid is unknown.",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "footer.json states no completeness: see footer.json",
+        "Neon A: footer.json has no gaze data loss counts, so how many recorded gaze samples the tracker marked invalid is unknown.",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-integrity_unknown",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "lab2_incomplete": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": false,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "lab2_incomplete",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": false,
+          "device_id": 1,
+          "io_failures": 3,
+          "label": "Neon A",
+          "lost_before_writing": 2,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": false,
+      "journal_io_failures": 1,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "lab2_incomplete",
+    "name": "lab2_incomplete",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/lab2_incomplete",
+    "problems": [
+      "Neon A: 3 disk writes failed, data lost before writing",
+      "journal: 1 row not written"
+    ],
+    "profile_id": "4c1e0000-0000-4000-8000-0000000000aa",
+    "profile_name": "Reading, lab 2",
+    "profile_restore_refusal": null,
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: 3 disk writes failed, data lost before writing",
+            "journal: 1 row not written",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "Neon A: 3 disk writes failed, data lost before writing",
+        "journal: 1 row not written",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-lab2_incomplete",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "lab2_named_like_pilot": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "lab2_named_like_pilot",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "lab2_named_like_pilot",
+    "name": "lab2_named_like_pilot",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/lab2_named_like_pilot",
+    "problems": [],
+    "profile_id": "4c1e0000-0000-4000-8000-0000000000aa",
+    "profile_name": "Pilot, single monitor",
+    "profile_restore_refusal": null,
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-lab2_named_like_pilot",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "lab2_no_tag_layouts": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "lab2_no_tag_layouts",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "lab2_no_tag_layouts",
+    "name": "lab2_no_tag_layouts",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/lab2_no_tag_layouts",
+    "problems": [],
+    "profile_id": "4c1e0000-0000-4000-8000-0000000000aa",
+    "profile_name": "Reading, lab 2",
+    "profile_restore_refusal": "This recording does not record its surfaces' tag layouts, so its profile cannot be restored.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-lab2_no_tag_layouts",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "lab2_restorable": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "lab2_restorable",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "lab2_restorable",
+    "name": "lab2_restorable",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/lab2_restorable",
+    "problems": [],
+    "profile_id": "4c1e0000-0000-4000-8000-0000000000aa",
+    "profile_name": "Reading, lab 2",
+    "profile_restore_refusal": null,
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-lab2_restorable",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "lab2_unclosed": {
+    "analysis_refusal": null,
+    "closed": false,
+    "complete": null,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "lab2_unclosed",
+    "duration_s": null,
+    "footer_error": null,
+    "integrity": null,
+    "journal_complete": true,
+    "label": "lab2_unclosed",
+    "name": "lab2_unclosed",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/lab2_unclosed",
+    "problems": [
+      "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing."
+    ],
+    "profile_id": "4c1e0000-0000-4000-8000-0000000000aa",
+    "profile_name": "Reading, lab 2",
+    "profile_restore_refusal": null,
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-lab2_unclosed",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "old_pilot_no_id": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "old_pilot_no_id",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "old_pilot_no_id",
+    "name": "old_pilot_no_id",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/old_pilot_no_id",
+    "problems": [],
+    "profile_id": null,
+    "profile_name": "Old pilot",
+    "profile_restore_refusal": "This recording names no study profile, so its profile cannot be restored.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-old_pilot_no_id",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "pilot": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "pilot",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "pilot",
+    "name": "pilot",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/pilot",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000002",
+    "profile_name": "Pilot, single monitor",
+    "profile_restore_refusal": "The profile 'Pilot, single monitor' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-pilot",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "pilot2025_no_tag_layouts": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "pilot2025_no_tag_layouts",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "pilot2025_no_tag_layouts",
+    "name": "pilot2025_no_tag_layouts",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/pilot2025_no_tag_layouts",
+    "problems": [],
+    "profile_id": "9a7b0000-0000-4000-8000-0000000000bb",
+    "profile_name": "Pilot 2025",
+    "profile_restore_refusal": "This recording does not record its surfaces' tag layouts, so its profile cannot be restored.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-pilot2025_no_tag_layouts",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "reading": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "reading",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "reading",
+    "name": "reading",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/reading",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-reading",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "reading_case_only": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "reading_case_only",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "reading_case_only",
+    "name": "reading_case_only",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/reading_case_only",
+    "problems": [],
+    "profile_id": "7F3C2A10-0000-4000-8000-000000000001",
+    "profile_name": "Reading, upper case",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here has this recording's id 7F3C2A10 in another letter case (7f3c2a10-0000-4000-8000-000000000001); ids that differ only in letter case cannot both be saved, and its recordings do not list under it; to restore it, edit the id inside one of the two profile files, and recordings of the edited id then list under neither profile.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-reading_case_only",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "reading_two_devices": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 2,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      },
+      {
+        "device_id": 2,
+        "label": "G3 lab",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "reading_two_devices",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        },
+        {
+          "complete": true,
+          "device_id": 2,
+          "io_failures": 0,
+          "label": "G3 lab",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "reading_two_devices",
+    "name": "reading_two_devices",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/reading_two_devices",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        },
+        {
+          "device": "G3 lab",
+          "device_id": 2,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-reading_two_devices",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "torn_footer": {
+    "analysis_refusal": null,
+    "closed": false,
+    "complete": null,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "torn_footer",
+    "duration_s": null,
+    "footer_error": "footer.json is not valid JSON (EOF while parsing a list at line 1 column 13): torn or cut short",
+    "integrity": null,
+    "journal_complete": true,
+    "label": "torn_footer",
+    "name": "torn_footer",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/torn_footer",
+    "problems": [
+      "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing. footer.json is not valid JSON (EOF while parsing a list at line 1 column 13): torn or cut short"
+    ],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing. footer.json is not valid JSON (EOF while parsing a list at line 1 column 13): torn or cut short",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing. footer.json is not valid JSON (EOF while parsing a list at line 1 column 13): torn or cut short",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-torn_footer",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "unclosed": {
+    "analysis_refusal": null,
+    "closed": false,
+    "complete": null,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "unclosed",
+    "duration_s": null,
+    "footer_error": null,
+    "integrity": null,
+    "journal_complete": true,
+    "label": "unclosed",
+    "name": "unclosed",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/sessions/unclosed",
+    "problems": [
+      "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing."
+    ],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "footer.json missing or unreadable: the recording did not close (crashed, still being written, or copied without it); its last rows may be missing.",
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-unclosed",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  }
+}

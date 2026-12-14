@@ -1,0 +1,4 @@
+{
+  "fixation": "GazeDeck's fixation rules changed, the classifier settings changed, a fixation output file is missing and the recording's end may have changed (it closed later)",
+  "latency": "GazeDeck's latency rules changed, the classifier settings changed, a latency output file is missing and the recording's end may have changed (it closed later)"
+}

@@ -1,0 +1,6 @@
+RTSP/1.0 200 OK
+CSeq: 3
+Session: 12345678;timeout=60
+Transport: RTP/AVP;unicast;client_port=5000-5001;server_port=6970-6971;source=192.168.1.7;ssrc=1A2B3C4D
+Content-Length: 0
+

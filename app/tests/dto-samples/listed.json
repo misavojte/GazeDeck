@@ -1,0 +1,1536 @@
+{
+  "computed": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "computed",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "computed",
+    "name": "computed",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/analysed/computed",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-computed",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "gaze_lossy": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "gaze_lossy",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "gaze_lossy",
+    "name": "gaze_lossy",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/analysed/gaze_lossy",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: 30.0% of recorded gaze samples were marked invalid by the tracker, over the 25% that reads check. Neon marks gaze invalid only while the glasses are not worn: blinks stay valid and are not in this share.",
+            "Neon A: 20.0% of recorded gaze samples had no usable surface pose live (surface out of view, its pose refused, or the gaze ray missing its plane). Time without a usable surface pose is not counted toward check; gaze that meets a surface's plane outside its bounds is projected and not in this share."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Neon A: 30.0% of recorded gaze samples were marked invalid by the tracker, over the 25% that reads check. Neon marks gaze invalid only while the glasses are not worn: blinks stay valid and are not in this share.",
+        "Neon A: 20.0% of recorded gaze samples had no usable surface pose live (surface out of view, its pose refused, or the gaze ray missing its plane). Time without a usable surface pose is not counted toward check; gaze that meets a surface's plane outside its bounds is projected and not in this share."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-gaze_lossy",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 2,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": true,
+            "verdict": "all_matched"
+          },
+          "timed_lag_ms": 20.0,
+          "usable": 2
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": true,
+        "verdict": "all_matched"
+      }
+    }
+  },
+  "p01": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p01",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p01",
+    "name": "p01",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p01",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p01",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "p02": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p02",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p02",
+    "name": "p02",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p02",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: newest validation episode not usable: points step too short (3/3 targets matched)."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "Neon A: newest validation episode not usable: points step too short (3/3 targets matched)."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-p02",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 2,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": false,
+            "verdict": "points_step_short"
+          },
+          "timed_lag_ms": 20.0,
+          "usable": 1
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": false,
+        "verdict": "points_step_short"
+      }
+    }
+  },
+  "p03": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p03",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p03",
+    "name": "p03",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p03",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag.",
+            "Neon A: newest validation episode unreadable: 1 validation file could not be read: 4b1e09aa.json: EOF while parsing an object at line 1 column 1."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Neon A: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag.",
+        "Neon A: newest validation episode unreadable: 1 validation file could not be read: 4b1e09aa.json: EOF while parsing an object at line 1 column 1."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p03",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 0,
+      "devices": [
+        {
+          "completed": 0,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 0,
+            "state": "unreadable",
+            "total": 0,
+            "usable": false,
+            "verdict": null
+          },
+          "timed_lag_ms": null,
+          "usable": 0
+        }
+      ],
+      "episode_count": 0,
+      "unreadable": [
+        "4b1e09aa.json: EOF while parsing an object at line 1 column 1"
+      ],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 0,
+        "state": "unreadable",
+        "total": 0,
+        "usable": false,
+        "verdict": null
+      }
+    }
+  },
+  "p04": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 2,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      },
+      {
+        "device_id": 2,
+        "label": "G3 lab",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p04",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        },
+        {
+          "complete": true,
+          "device_id": 2,
+          "io_failures": 0,
+          "label": "G3 lab",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p04",
+    "name": "p04",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p04",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: newest validation episode unreadable: 1 validation file could not be read: v3.json: expected value at line 1 column 1."
+          ],
+          "word": "check"
+        },
+        {
+          "device": "G3 lab",
+          "device_id": 2,
+          "reasons": [
+            "G3 lab: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag.",
+            "G3 lab: newest validation episode unreadable: 1 validation file could not be read: v3.json: expected value at line 1 column 1."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "G3 lab: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag.",
+        "Neon A: newest validation episode unreadable: 1 validation file could not be read: v3.json: expected value at line 1 column 1.",
+        "G3 lab: newest validation episode unreadable: 1 validation file could not be read: v3.json: expected value at line 1 column 1."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p04",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 2,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 0,
+            "state": "unreadable",
+            "total": 0,
+            "usable": false,
+            "verdict": null
+          },
+          "timed_lag_ms": 20.0,
+          "usable": 2
+        },
+        {
+          "completed": 0,
+          "device": "G3 lab",
+          "device_id": 2,
+          "newest": {
+            "device_id": 2,
+            "inaccurate": false,
+            "matched": 0,
+            "state": "unreadable",
+            "total": 0,
+            "usable": false,
+            "verdict": null
+          },
+          "timed_lag_ms": null,
+          "usable": 0
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [
+        "v3.json: expected value at line 1 column 1"
+      ],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 0,
+        "state": "unreadable",
+        "total": 0,
+        "usable": false,
+        "verdict": null
+      }
+    }
+  },
+  "p05": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p05",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p05",
+    "name": "p05",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p05",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p05",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "p06": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p06",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p06",
+    "name": "p06",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p06",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Closed and complete, validated, at most 25% of recorded gaze samples marked invalid by the tracker, no calibration or validation caveat."
+          ],
+          "word": "usable"
+        }
+      ],
+      "reasons": [
+        "Closed and complete, validated, at most 25% of recorded gaze samples marked invalid by the tracker, no calibration or validation caveat."
+      ],
+      "word": "usable"
+    },
+    "session_id": "case-p06",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 2,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": true,
+            "verdict": "all_matched"
+          },
+          "timed_lag_ms": 20.0,
+          "usable": 2
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": true,
+        "verdict": "all_matched"
+      }
+    }
+  },
+  "p07": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p07",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p07",
+    "name": "p07",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p07",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p07",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "p08": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 2,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      },
+      {
+        "device_id": 2,
+        "label": "G3 lab",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p08",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        },
+        {
+          "complete": true,
+          "device_id": 2,
+          "io_failures": 0,
+          "label": "G3 lab",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p08",
+    "name": "p08",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p08",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag."
+          ],
+          "word": "check"
+        },
+        {
+          "device": "G3 lab",
+          "device_id": 2,
+          "reasons": [
+            "G3 lab: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Neon A: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag.",
+        "G3 lab: this recording's journal holds no measured gaze-to-scene lag, so gaze is mapped without one. While the head turns, the uncorrected lag shifts gaze against the scene: surface error grows with head speed times the lag."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p08",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 2,
+      "devices": [
+        {
+          "completed": 1,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": true,
+            "verdict": "all_matched"
+          },
+          "timed_lag_ms": null,
+          "usable": 1
+        },
+        {
+          "completed": 1,
+          "device": "G3 lab",
+          "device_id": 2,
+          "newest": {
+            "device_id": 2,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": true,
+            "verdict": "all_matched"
+          },
+          "timed_lag_ms": null,
+          "usable": 1
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": true,
+        "verdict": "all_matched"
+      }
+    }
+  },
+  "p09": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p09",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p09",
+    "name": "p09",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p09",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p09",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "p10": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p10",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p10",
+    "name": "p10",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p10",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: newest validation episode not usable: no matched target has an accuracy (3/3 targets matched)."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "Neon A: newest validation episode not usable: no matched target has an accuracy (3/3 targets matched)."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-p10",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 2,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": false,
+            "verdict": "all_matched"
+          },
+          "timed_lag_ms": 20.0,
+          "usable": 0
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": false,
+        "verdict": "all_matched"
+      }
+    }
+  },
+  "p11": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p11",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p11",
+    "name": "p11",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p11",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p11",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "p12": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 2,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      },
+      {
+        "device_id": 2,
+        "label": "G3 lab",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p12",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        },
+        {
+          "complete": true,
+          "device_id": 2,
+          "io_failures": 0,
+          "label": "G3 lab",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p12",
+    "name": "p12",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p12",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: newest validation episode not usable: points step too short (3/3 targets matched)."
+          ],
+          "word": "problem"
+        },
+        {
+          "device": "G3 lab",
+          "device_id": 2,
+          "reasons": [
+            "Not validated on G3 lab: no saved validation episode."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Neon A: newest validation episode not usable: points step too short (3/3 targets matched).",
+        "Not validated on G3 lab: no saved validation episode."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-p12",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 2,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": false,
+            "verdict": "points_step_short"
+          },
+          "timed_lag_ms": 20.0,
+          "usable": 1
+        },
+        {
+          "completed": 0,
+          "device": "G3 lab",
+          "device_id": 2,
+          "newest": null,
+          "timed_lag_ms": null,
+          "usable": 0
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": false,
+        "verdict": "points_step_short"
+      }
+    }
+  },
+  "p13": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p13",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p13",
+    "name": "p13",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p13",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Not validated: no saved validation episode in this recording, so its accuracy is not measured."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p13",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": null
+  },
+  "p14": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "p14",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "p14",
+    "name": "p14",
+    "next_label": "p15",
+    "other_format": null,
+    "path": "<ROOT>/analysed/p14",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: gaze is mapped with a scene lag of 34.8 ms carried from an earlier recording on this connection (episode earlier), not measured in this one; the headset may have been refitted since."
+          ],
+          "word": "check"
+        }
+      ],
+      "reasons": [
+        "Neon A: gaze is mapped with a scene lag of 34.8 ms carried from an earlier recording on this connection (episode earlier), not measured in this one; the headset may have been refitted since."
+      ],
+      "word": "check"
+    },
+    "session_id": "case-p14",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 2,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": true,
+            "verdict": "all_matched"
+          },
+          "timed_lag_ms": null,
+          "usable": 2
+        }
+      ],
+      "episode_count": 2,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": true,
+        "verdict": "all_matched"
+      }
+    }
+  },
+  "validation_every_kind": {
+    "analysis_refusal": null,
+    "closed": true,
+    "complete": true,
+    "counts_at_start": false,
+    "datasheet_calibration": [],
+    "device_count": 1,
+    "devices": [
+      {
+        "device_id": 1,
+        "label": "Neon A",
+        "last_battery": null
+      }
+    ],
+    "dir_name": "validation_every_kind",
+    "duration_s": 750.0,
+    "footer_error": null,
+    "integrity": {
+      "consumer_complete": true,
+      "devices": [
+        {
+          "complete": true,
+          "device_id": 1,
+          "io_failures": 0,
+          "label": "Neon A",
+          "lost_before_writing": 0,
+          "truncated_streams": [],
+          "writer_panicked": false
+        }
+      ],
+      "journal_complete": true,
+      "journal_io_failures": 0,
+      "journal_truncated": false
+    },
+    "journal_complete": true,
+    "label": "validation_every_kind",
+    "name": "validation_every_kind",
+    "next_label": null,
+    "other_format": null,
+    "path": "<ROOT>/analysed/validation_every_kind",
+    "problems": [],
+    "profile_id": "7f3c2a10-0000-4000-8000-000000000001",
+    "profile_name": "Reading study 2026",
+    "profile_restore_refusal": "The profile 'Reading study 2026' here already has this recording's id 7f3c2a10, so its recordings list under it; switch to it.",
+    "quality": {
+      "devices": [
+        {
+          "device": "Neon A",
+          "device_id": 1,
+          "reasons": [
+            "Neon A: newest validation episode not usable: points step too short (3/3 targets matched)."
+          ],
+          "word": "problem"
+        }
+      ],
+      "reasons": [
+        "Neon A: newest validation episode not usable: points step too short (3/3 targets matched)."
+      ],
+      "word": "problem"
+    },
+    "session_id": "case-validation_every_kind",
+    "started_at": "2026-10-01T10:00:00+02:00",
+    "started_label": "2026-10-01 10:00",
+    "validation": {
+      "device_count": 1,
+      "devices": [
+        {
+          "completed": 5,
+          "device": "Neon A",
+          "device_id": 1,
+          "newest": {
+            "device_id": 1,
+            "inaccurate": false,
+            "matched": 3,
+            "state": "scored",
+            "total": 3,
+            "usable": false,
+            "verdict": "points_step_short"
+          },
+          "timed_lag_ms": 20.0,
+          "usable": 1
+        }
+      ],
+      "episode_count": 5,
+      "unreadable": [],
+      "worst": {
+        "device_id": 1,
+        "inaccurate": false,
+        "matched": 3,
+        "state": "scored",
+        "total": 3,
+        "usable": false,
+        "verdict": "points_step_short"
+      }
+    }
+  }
+}

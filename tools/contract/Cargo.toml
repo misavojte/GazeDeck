@@ -1,0 +1,15 @@
+[package]
+name = "gazedeck-contract"
+version = "0.1.0"
+edition = "2021"
+description = "Test-time generators for the client contract: golden files, TypeScript render, blank DTO values (a tool, never a runtime dependency)"
+publish = false
+
+[dependencies]
+serde_json = { workspace = true }
+specta = { workspace = true }
+specta-typescript = "=0.0.15"
+specta-serde = "=0.0.15"
+
+[dev-dependencies]
+serde = { workspace = true }

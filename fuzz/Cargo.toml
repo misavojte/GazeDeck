@@ -1,0 +1,66 @@
+# cargo-fuzz targets over every network parser (`gazedeck_core::trackers::fuzz_target`).
+# Own workspace: never built by the gate (nightly + libFuzzer).
+[package]
+name = "gazedeck-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+gazedeck-core = { path = "../core" }
+
+[workspace]
+members = ["."]
+
+[[bin]]
+name = "rtp_h264"
+path = "fuzz_targets/rtp_h264.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "annex_b"
+path = "fuzz_targets/annex_b.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "sdp"
+path = "fuzz_targets/sdp.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "rtsp_headers"
+path = "fuzz_targets/rtsp_headers.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "neon_gaze"
+path = "fuzz_targets/neon_gaze.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "tobii_gaze"
+path = "fuzz_targets/tobii_gaze.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "neon_calibration"
+path = "fuzz_targets/neon_calibration.rs"
+test = false
+doc = false
+bench = false

@@ -1,0 +1,25 @@
+[package]
+name = "gazedeck-analysis"
+version.workspace = true
+edition = "2021"
+description = "Offline analysis for GazeDeck: pure over a finished recording (fixations, delivery latency, exports, reports)"
+
+[dependencies]
+gazedeck-core = { path = "../core" }
+nalgebra = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+specta = { workspace = true }
+thiserror = { workspace = true }
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+# The SPS parser behind the gazeMapper export's `avcC` box (`export`).
+h264-reader = "0.8"
+zstd = "0.13"
+
+[dev-dependencies]
+# `refuse_next_journal_emit_for_tests`: `recorder_tests` cannot fill a disk.
+gazedeck-core = { path = "../core", features = ["test-hooks"] }
+# RFC 4180 reader for the CSVs the export and fixations write (labels with commas and quotes).
+csv = "1"
+png = "0.17"

@@ -1,0 +1,119 @@
+{
+  "config": {
+    "i2mc": {
+      "downsample_factors": [],
+      "interp_edge_samples": 2,
+      "max_disp_deg": 4.763642,
+      "max_interp_gap_ms": 250.0,
+      "merge_dist_deg": 1.909152,
+      "merge_gap_ms": 81.0,
+      "min_dur_ms": 50.0,
+      "onoffset_thresh": 3.0,
+      "step_ms": 20.0,
+      "threshold_n_std": 2.0,
+      "window_ms": 200.0
+    },
+    "reproject": true
+  },
+  "eyemovementtype_values": [
+    "Fixation",
+    "NotClassified",
+    "TrackingLoss",
+    "SurfaceLoss"
+  ],
+  "fixation_samples": "fixation_samples.csv",
+  "is_reference": true,
+  "journal_rows": 0,
+  "operator_segments": [],
+  "recording_unclosed": true,
+  "results": [
+    {
+      "device": "<text>",
+      "device_end": 1790000003.795,
+      "device_start": 1790000000.0,
+      "episode_id": null,
+      "fixation_durations_ms": [
+        984.999895,
+        1769.999981,
+        990.00001
+      ],
+      "fixation_inside": [
+        true,
+        false,
+        true
+      ],
+      "ms_by_type": {
+        "fixation": 3744.999886,
+        "not_classified": 55.000305,
+        "surface_loss": 0.0,
+        "tracking_loss": 0.0
+      },
+      "n_fixations": 3,
+      "n_samples": 760,
+      "participant": "golden",
+      "reproject": {
+        "gate_source": "defaults",
+        "held": 0,
+        "interpolated": 760,
+        "lost_vs_live": 0,
+        "poses_admitted_by_tracked": 0,
+        "recovered": 0,
+        "rows": 760,
+        "scene_lag_episode_id": null,
+        "scene_lag_ms": 0.0,
+        "scene_lag_source": "none",
+        "scene_lag_unused_rows": 0,
+        "surface_changed_vs_live": 0,
+        "tracker_invalid": 0,
+        "unanchored": 0
+      },
+      "stimulus": "Session",
+      "surfaces": [
+        {
+          "csv_stimulus": "<text>",
+          "fixation_ms": 2754.999876,
+          "fixation_ms_inside": 984.999895,
+          "n_fixations": 2,
+          "n_fixations_inside": 1,
+          "n_samples_moved": 78,
+          "n_samples_usable": 558,
+          "name": "Left",
+          "surface": 0,
+          "viewing_distance_mm": 600.0
+        },
+        {
+          "csv_stimulus": "<text>",
+          "fixation_ms": 990.00001,
+          "fixation_ms_inside": 990.00001,
+          "n_fixations": 1,
+          "n_fixations_inside": 1,
+          "n_samples_moved": 0,
+          "n_samples_usable": 202,
+          "name": "Right",
+          "surface": 1,
+          "viewing_distance_mm": 600.0
+        }
+      ],
+      "validation_number": null,
+      "verdict": null,
+      "wall_end": 1790000003.795,
+      "wall_start": 1790000000.0,
+      "window_clock": null
+    }
+  ],
+  "source": [
+    {
+      "classifier_rate_hz": 200.0,
+      "device": "<text>",
+      "gaze_rate_hz": 199.999996,
+      "gazes_complete": true,
+      "gazes_rows": 760,
+      "n_expected_samples": 760,
+      "n_missing_samples": 0,
+      "participant": "golden",
+      "poses_complete": true,
+      "poses_rows": 234,
+      "time_origin_device_ts": 1790000000.0
+    }
+  ]
+}

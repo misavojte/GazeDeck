@@ -1,0 +1,8 @@
+v=0
+a=control:*
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H264/90000
+a=control:stream=0
+m=application 0 RTP/AVP 98
+a=rtpmap:98 com.pupillabs.gaze1/200
+a=control:stream=1

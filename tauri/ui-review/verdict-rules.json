@@ -1,0 +1,9 @@
+{
+  "none_matched": { "matches_trusted": true },
+  "points_step_truncated": { "matches_trusted": false },
+  "points_step_short": { "matches_trusted": false },
+  "beyond_layout_reach": { "matches_trusted": false },
+  "some_unmatched": { "matches_trusted": true },
+  "accuracy_over_threshold": { "matches_trusted": true },
+  "all_matched": { "matches_trusted": true }
+}

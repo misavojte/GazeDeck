@@ -1,0 +1,77 @@
+# Workspace-local cargo configuration.
+
+# Portable baseline instead of `target-cpu=native`.
+#
+# `native` compiles for the exact CPU doing the build, so a binary built on a
+# newer machine dies with SIGILL on an older one — no diagnostic, just a
+# crash. This artefact exists to be rebuilt by other labs, so that is a
+# reproducibility hazard, and the flag also applies to build scripts and proc
+# macros.
+#
+# `x86-64-v3` (Haswell 2013+ / Excavator 2015+) keeps AVX2, FMA and BMI1/2 —
+# the parts that would matter — while running anywhere from the last decade.
+#
+# Measured cost of the change: none. A/B on the Rust-only hot paths
+# (`projection::ProjectionStage::project_gaze` 4 ns, `undistort::brown_conrady` 63 ns) is identical
+# with `native`, with a portable baseline, and with no flag at all. The reason
+# is structural: rustflags reach only Rust codegen, and every expensive path
+# in this pipeline is inside the vendored libapriltag C, which the `cc` crate
+# builds without ever seeing these flags (see the CFLAGS note below).
+#
+# aarch64 deliberately gets no override: ARMv8 mandates NEON, so the baseline
+# is already vectorised and `native` bought nothing there either — while
+# carrying the same SIGILL hazard across Apple Silicon generations.
+[target.'cfg(target_arch = "x86_64")']
+rustflags = ["-C", "target-cpu=x86-64-v3"]
+
+[env]
+# apriltag-sys builds its bundled libapriltag 3.4 with the `cc` crate. Its
+# default tries pkg-config first, which would link whatever libapriltag the
+# host has installed; pin the bundled sources so every machine runs one detector.
+# 3.4 brings its own Win32 threads (common/pthreads_cross.h), so MSVC needs no
+# pthread shim.
+APRILTAG_SYS_METHOD = "raw,static"
+
+# Where the scene-video pipeline looks first for libavcodec/libavutil at run
+# time (`devices/libav.rs`; the scene decoder on Windows and Linux — macOS
+# decodes in VideoToolbox and loads the pair only for `decode_bench`, which
+# measures libavcodec beside it).
+# Applies to everything cargo runs — `cargo test`, `cargo run --example
+# decode_bench`, and `npm run tauri dev` — so dropping `avcodec-63.dll` +
+# `avutil-61.dll` (or the minimal gray-enabled pair from
+# `tools/ffmpeg-min/build.sh`) into `ffmpeg/` (gitignored) is
+# the whole dev setup. Not a build dependency: absent, the stream stays on
+# openh264 and the footer's `scene_decoder` says so. An installed app looks
+# beside its executable instead.
+GAZEDECK_FFMPEG_DIR = { value = "ffmpeg", relative = true }
+
+# GCC 15+ defaults to C23, where `void (*f)()` means "no arguments"; the vendored
+# libapriltag (zhash.c, zmaxheap.c) calls such pointers with one and fails to
+# compile. Pin the pre-C23 dialect on Linux. Harmless on older GCC and clang.
+CFLAGS_x86_64_unknown_linux_gnu = "-std=gnu17"
+CFLAGS_aarch64_unknown_linux_gnu = "-std=gnu17"
+
+# ── Unverified: vectorising the C where the work actually is ─────────────────
+#
+# `apriltag-sys` builds libapriltag through the `cc` crate, which honours
+# OPT_LEVEL (so -O3 in release) but never passes a target-cpu flag — the C is
+# compiled for the bare target baseline, which on x86-64 is SSE2. Since 100 %
+# of detection time is in that C, this is the only build flag with real
+# headroom on x86 hosts. `cc` reads per-target CFLAGS, so it can be scoped
+# without breaking aarch64 builds.
+#
+# Measured as a no-op on aarch64-apple-darwin (NEON is baseline there), and
+# NOT tested on Windows — enable only alongside a before/after run of
+# `cargo bench -p gazedeck-core --bench detection` on the target machine. Note the
+# flag spelling differs by compiler, not just by triple:
+#
+#   CFLAGS_x86_64_pc_windows_msvc   = "/arch:AVX2"          # cl.exe
+#   CFLAGS_x86_64_unknown_linux_gnu = "-march=x86-64-v3"    # gcc/clang
+#   CFLAGS_x86_64_apple_darwin      = "-march=x86-64-v3"    # clang
+
+# LLD instead of link.exe (ships w/ rustup; mold links ELF only).
+# 2026-11-12, core edit, core+app --no-run, line tables: all targets
+# 17-18 s -> 12 s, --lib --tests 13-15 s -> 9-12 s; cargo test --workspace
+# 1538 passed; GUI builds, PDBs written. Release (lto fat) build untested.
+[target.x86_64-pc-windows-msvc]
+linker = "rust-lld.exe"

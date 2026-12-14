@@ -1,0 +1,29 @@
+This installer bundles an unmodified, minimal shared build of FFmpeg's
+libavcodec and libavutil (avcodec-63.dll, avutil-61.dll), loaded at run
+time by gazedeck-core (core/src/decode/libav.rs) to decode the H.264 scene
+video stream. This is the *fast* scene decoder: without it GazeDeck falls back
+to the bundled openh264 decoder automatically, 2-3x slower per frame, and
+says which one ran in every session's footer.json (`scene_decoder`,
+`scene_decoder_detail`).
+
+Licence: FFmpeg's libavcodec and libavutil are LGPL v2.1-or-later. This
+build carries no GPL-only component (`--enable-gpl` was not passed, see
+tools/ffmpeg-min/build.sh) and is redistributed unmodified apart from the
+configure flags below, which only remove functionality (every codec,
+demuxer, muxer and protocol but the H.264 decoder and parser) and enable
+the luma-only fast path GazeDeck relies on:
+
+  ./configure --enable-shared --disable-static --disable-all \
+    --enable-avcodec --enable-decoder=h264 --enable-parser=h264 \
+    --enable-gray --disable-programs --disable-doc --disable-debug \
+    --disable-autodetect --disable-network --disable-iconv \
+    --disable-zlib --disable-bzlib --disable-lzma
+
+Default version built: FFmpeg 9.0.1 (libavcodec 63.1.101). If this copy
+was rebuilt against a newer release, tools/ffmpeg-min/build.sh in the
+source tree that produced it names the exact version used.
+
+Corresponding source: https://ffmpeg.org/releases/ffmpeg-9.0.1.tar.xz (or
+the newer release tools/ffmpeg-min/build.sh was run with), plus that
+script itself — the complete, exact build recipe this binary was produced
+from. FFmpeg's full licence text: https://ffmpeg.org/legal.html

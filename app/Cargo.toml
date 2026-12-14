@@ -1,0 +1,69 @@
+[package]
+name = "gazedeck-app"
+version.workspace = true
+edition = "2021"
+description = "GazeDeck's application layer — device activation, session lifecycle, validation episodes and offline analysis, with no user interface attached"
+
+[lib]
+name = "gazedeck_app"
+
+# The headless client. `gazedeck-gui` is the other one; neither is privileged.
+[[bin]]
+name = "gazedeck"
+path = "src/bin/gazedeck/main.rs"
+
+[dependencies]
+gazedeck-core = { path = "../core" }
+gazedeck-analysis = { path = "../analysis" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+specta = { workspace = true }
+log = "0.4"
+thiserror = { workspace = true }
+# Where settings.json and the profiles live (`config/settings.rs`).
+dirs = "5"
+nalgebra = { workspace = true }
+# "full" rather than the library's enumerated set: this crate owns a binary,
+# so it needs `rt` to build a runtime and `signal` for the CLI's stop
+# signals. The cost lands on the two clients, never on the cdylib.
+tokio = { version = "1.37", features = ["full"] }
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+parking_lot = "0.12"
+fs2 = "0.4.3"
+# `catch_unwind` on the session start (`session/start.rs`), as core does on
+# its stream attempts. Already in the lock through core.
+futures-util = "0.3"
+# The same allocator the desktop shell installs (`tauri/src/main.rs`). Both
+# clients drive the same engine, so a tail measured on one has to transfer to
+# the other -- and the headless client is the one a scripted study runs and
+# quotes numbers from. Not a hot-path claim: `benches/allocations.rs` asserts
+# the per-packet paths allocate nothing. It is the per-frame detection vectors,
+# the NAL chunks and the writer thread, which would otherwise meet macOS's
+# system malloc here and mimalloc there.
+mimalloc = { version = "0.1", default-features = false }
+
+# The CLI reads SIGHUP's inherited disposition, so `nohup` keeps working
+# (`bin/gazedeck/stop_signal.rs`). Already in the lock through tokio.
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+# The session keep-awake request (`session/keep_awake.rs`): a power request
+# handle, not `SetThreadExecutionState`, which belongs to the calling thread.
+# Already in the lock through tokio and others.
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Power", "Win32_System_Threading"] }
+
+[dev-dependencies]
+# RFC 4180 reader for exported CSVs (a participant label may hold a comma).
+csv = "1"
+# A paused clock for the CLI's end-of-recording tests (`--duration` runs to
+# 90 s of virtual time in microseconds of real time).
+tokio = { version = "1.37", features = ["test-util"] }
+# The CLI stdout contract (`bin/gazedeck/contract.rs`): golden check, TypeScript render, blank DTO values.
+gazedeck-contract = { path = "../tools/contract" }
+# Recording test seams, absent from client builds.
+gazedeck-core = { path = "../core", features = ["test-hooks"] }
+# Hand-written recordings for the offline-analysis tests (core's own
+# version, so no second copy in the tree).
+zstd = "0.13"

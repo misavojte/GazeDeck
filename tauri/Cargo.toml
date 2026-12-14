@@ -1,0 +1,47 @@
+[package]
+name = "gazedeck-gui"
+version.workspace = true
+description = "A Tauri App"
+authors = ["you"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "gazedeck_gui_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# The application layer. The shell reaches for `gazedeck-core` only where a
+# command signature names one of its types; everything it *does* goes
+# through `gazedeck-app`, which is what keeps this crate a client.
+gazedeck-app = { path = "../app" }
+gazedeck-core = { path = "../core" }
+gazedeck-analysis = { path = "../analysis" }
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+tauri-plugin-dialog = "2"
+serde = { workspace = true }
+specta = { workspace = true }
+nalgebra = { workspace = true }
+mimalloc = { version = "0.1", default-features = false }
+
+[dev-dependencies]
+# ts_export samples.
+serde_json = { workspace = true }
+# Command signatures for the generated api.ts: dev-only, `cfg_attr(test, specta::specta)`.
+specta = { workspace = true, features = ["function"] }
+# `specta` feature: `tauri::State` and `AppHandle` arguments drop out of the collected functions.
+tauri = { version = "2", features = ["specta"] }
+heck = "0.5"
+# types.ts generation and its staleness test (src/app/ts_export/).
+specta-typescript = "=0.0.15"
+specta-serde = "=0.0.15"
+# Shared generators: golden files, serde-shaped TypeScript, blank DTO values.
+gazedeck-contract = { path = "../tools/contract" }

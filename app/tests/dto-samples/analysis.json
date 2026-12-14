@@ -1,0 +1,360 @@
+{
+  "computed": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52000,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1120,
+      "n_fixations_inside": 1004,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/computed"
+  },
+  "gaze_lossy": {
+    "delivery": null,
+    "fixations": null,
+    "path": "<ROOT>/analysed/gaze_lossy"
+  },
+  "p01": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52001,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1437,
+      "n_fixations_inside": 1211,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p01"
+  },
+  "p02": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52002,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": null,
+      "build_commit": null,
+      "config_matches_current": true,
+      "current": false,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1474,
+      "n_fixations_inside": 1242,
+      "outdated_causes": [
+        "rules"
+      ],
+      "rules_match_current": false,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p02"
+  },
+  "p03": {
+    "delivery": null,
+    "fixations": null,
+    "path": "<ROOT>/analysed/p03"
+  },
+  "p04": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52004,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": false,
+      "current": false,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1548,
+      "n_fixations_inside": null,
+      "outdated_causes": [
+        "settings"
+      ],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p04"
+  },
+  "p05": {
+    "delivery": {
+      "analysis_revision": 0,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": false,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52005,
+      "outdated_causes": [
+        "rules"
+      ],
+      "rules_match_current": false
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": false,
+      "n_fixations": 1585,
+      "n_fixations_inside": 1335,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p05"
+  },
+  "p06": {
+    "delivery": null,
+    "fixations": null,
+    "path": "<ROOT>/analysed/p06"
+  },
+  "p07": {
+    "delivery": null,
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1659,
+      "n_fixations_inside": 1397,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p07"
+  },
+  "p08": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52008,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": false,
+      "current": false,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1696,
+      "n_fixations_inside": null,
+      "outdated_causes": [
+        "settings"
+      ],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p08"
+  },
+  "p09": {
+    "delivery": null,
+    "fixations": null,
+    "path": "<ROOT>/analysed/p09"
+  },
+  "p10": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52010,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": false,
+      "n_fixations": 1770,
+      "n_fixations_inside": 1490,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p10"
+  },
+  "p11": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52011,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1807,
+      "n_fixations_inside": 1521,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p11"
+  },
+  "p12": {
+    "delivery": null,
+    "fixations": null,
+    "path": "<ROOT>/analysed/p12"
+  },
+  "p13": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52013,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1881,
+      "n_fixations_inside": 1583,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p13"
+  },
+  "p14": {
+    "delivery": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "current": true,
+      "generated_at": "2026-10-30T14:02:40+01:00",
+      "n_consumers": 1,
+      "n_devices": 1,
+      "n_echoes": 52014,
+      "outdated_causes": [],
+      "rules_match_current": true
+    },
+    "fixations": {
+      "analysis_revision": 1,
+      "build_commit": "7eb2a19c4f0e5d2b9a1c3e8f6d4b2a0918273645",
+      "config_matches_current": true,
+      "current": true,
+      "generated_at": "2026-10-30T14:02:11+01:00",
+      "is_reference": true,
+      "n_fixations": 1918,
+      "n_fixations_inside": 1614,
+      "outdated_causes": [],
+      "rules_match_current": true,
+      "stimuli": [
+        "Session",
+        "Validation 1"
+      ]
+    },
+    "path": "<ROOT>/analysed/p14"
+  },
+  "validation_every_kind": {
+    "delivery": null,
+    "fixations": null,
+    "path": "<ROOT>/analysed/validation_every_kind"
+  }
+}
